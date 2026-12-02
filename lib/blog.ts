@@ -331,21 +331,22 @@ const ARTICLES: ArticleMeta[] = [
   },
   {
     slug: 'idee-cadeau-agriculteur-eleveur',
-    titre: 'Idée cadeau pour un agriculteur ou un éleveur : ce qui fait vraiment plaisir à Noël',
-    titreSeo: 'Idée cadeau agriculteur : quoi offrir à un éleveur ?',
+    titre: 'Idée cadeau agriculteur : notre top 10 pour faire plaisir à un éleveur',
+    titreSeo: 'Idée cadeau agriculteur : top 10 pour un éleveur',
     description:
-      'Cadeaux utiles dehors, clin d’œil au troupeau, gourmandise à partager à la ferme : nos idées pour offrir à un agriculteur ou un éleveur à Noël.',
+      'Top 10 des cadeaux pour un agriculteur ou un éleveur : vaches en chocolat, photo du troupeau, équipement chaud, sortie près de la ferme, coup de main.',
     extrait:
-      'Gants et lampe frontale, photo du troupeau, sortie compatible avec les soins des bêtes, grande boîte à partager en famille : comment choisir un cadeau qui tient compte du métier d’agriculteur ou d’éleveur.',
+      'Dix idées qui tiennent compte du métier : un clin d’œil au troupeau en chocolat, de quoi avoir chaud dehors, une sortie compatible avec les soins des bêtes.',
     categorie: 'Conseils',
     datePublication: '2026-11-18',
+    dateMiseAJour: '2026-12-02',
     image: {
       src: '/images/comtoises/coffret-20-ouvert-3.jpg',
       alt: 'Boîte de 20 Belles Comtoises ouverte sur l’herbe : quatre rangées de vaches en chocolat au lait, caramel, blanc et noir',
       width: 1200,
       height: 1600,
     },
-    tempsLectureMin: 5,
+    tempsLectureMin: 4,
     motsCles: ['idée cadeau agriculteur', 'cadeau éleveur', 'cadeau Noël agriculteur', 'cadeau éleveur de vaches', 'vache en chocolat'],
     liens: ['vache-montbeliarde-franche-comte', 'cadeau-gourmand-franche-comte'],
   },

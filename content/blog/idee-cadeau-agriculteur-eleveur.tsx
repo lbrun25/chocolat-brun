@@ -29,97 +29,89 @@ export default function IdeeCadeauAgriculteurEleveur() {
   return (
     <>
       <p className="lead">
-        Pour faire plaisir à un agriculteur ou à un éleveur, choisissez un cadeau qui tient compte de son métier : utile
-        dehors par tous les temps, en lien avec ses bêtes ou sa ferme, ou à partager avec ceux qui vivent et travaillent
-        autour de lui. Les cadeaux qui supposent de partir loin ou de libérer du temps sont les plus délicats, car les
-        animaux, eux, ne prennent pas de vacances à Noël.
+        Pour faire plaisir à un agriculteur ou à un éleveur, choisissez un cadeau qui tient compte de son métier : en
+        lien avec ses bêtes ou sa ferme, utile dehors par tous les temps, ou à partager avec ceux qui l’entourent. Voici
+        notre top 10, du clin d’œil gourmand au coup de main.
       </p>
 
-      <h2>Qu’offrir à un agriculteur qui « a déjà tout » ?</h2>
+      <h2>Quel est le top 10 des cadeaux pour un agriculteur ou un éleveur ?</h2>
+
+      <h3>1. Des vaches montbéliardes en chocolat</h3>
       <p>
-        Un agriculteur n’a pas forcément tout : il a surtout ce dont il a besoin pour travailler, et le renouvelle
-        rarement pour lui-même. Les cadeaux utiles qui touchent juste sont ceux qui rendent les journées d’hiver plus
-        confortables :
+        C’est un clin d’œil à son troupeau qui se mange en famille. Les Belles Comtoises, petites vaches montbéliardes
+        en chocolat praliné noisette fabriquées par Mélanie et Cédric Brun à Charquemont (Doubs), se commandent en{' '}
+        <Link href="/belles-comtoises#coffrets">coffrets de 6 à 30 vaches</Link>. Quatre recettes : lait, noir, blanc
+        et caramel.
+      </p>
+
+      <h3>2. Une belle photo de son troupeau</h3>
+      <p>
+        Prise au pré l’été dernier, tirée en grand format et encadrée. Un éleveur parle de ses bêtes comme d’autres
+        parlent de leur équipe : ce cadeau montre que vous vous y intéressez.
+      </p>
+
+      <h3>3. Des gants et des chaussettes chaudes</h3>
+      <p>Ils s’usent vite, et on n’en a jamais trop dans la poche de la veste ou dans le tracteur.</p>
+
+      <h3>4. Une lampe frontale rechargeable</h3>
+      <p>En décembre, une bonne partie du travail se fait sans lumière du jour, et les deux mains restent libres.</p>
+
+      <h3>5. Une bouteille isotherme</h3>
+      <p>Elle garde le café chaud jusqu’au milieu de la matinée, loin de la cuisine.</p>
+
+      <h3>6. Un bonnet ou un tour de cou</h3>
+      <p>
+        Pour les soins du matin, quand il fait encore nuit. L’équipement plus technique (bottes, cotte, outillage) se
+        choisit à la taille et à l’usage de chacun : sauf référence précise, laissez-le lui choisir.
+      </p>
+
+      <h3>7. Un livre sur sa race ou sur sa région</h3>
+      <p>
+        Un ouvrage sur l’élevage local se feuillette au coin du feu. En Franche-Comté, notre portrait de{' '}
+        <Link href="/blog/vache-montbeliarde-franche-comte">la vache montbéliarde</Link> vous donnera de quoi glisser une
+        phrase juste sur la carte.
+      </p>
+
+      <h3>8. Un panier de produits de la région</h3>
+      <p>
+        Choisissez ce que la ferme ne produit pas elle-même. Pour composer le vôtre, voyez nos{' '}
+        <Link href="/blog/cadeau-gourmand-franche-comte">idées de cadeaux gourmands de Franche-Comté</Link>.
+      </p>
+
+      <h3>9. Une sortie près de la ferme</h3>
+      <p>
+        Un restaurant à quelques kilomètres ou un spectacle un soir de semaine : on rentre à temps pour les bêtes. Un
+        bon sans date imposée, ou valable longtemps, lui laisse choisir le bon moment.
+      </p>
+
+      <h3>10. Un coup de main</h3>
+      <p>
+        Si vous savez faire, offrez du temps pour un chantier précis : rentrer le bois, repeindre une barrière. Écrivez
+        la tâche et proposez deux ou trois dates sur une jolie carte.
+      </p>
+
+      <h2>Les Belles Comtoises : quel coffret offrir à un éleveur ?</h2>
+      <p>
+        Nos Belles Comtoises sont moulées, enrobées et emballées dans notre atelier de Charquemont, au cœur du
+        Haut-Doubs. Chacune renferme un praliné noisette, sous un chocolat pur beurre de cacao. Le format dépend de la
+        place que le cadeau prendra dans la maison :
       </p>
       <ul>
         <li>
-          <strong>Des gants et des chaussettes chaudes</strong> : ils s’usent vite, et on n’en a jamais trop dans la
-          poche de la veste ou dans le tracteur.
+          <strong>La réglette de 6</strong> pour un voisin agriculteur ou celui qui vient vous dépanner.
         </li>
         <li>
-          <strong>Un bonnet ou un tour de cou</strong> pour les soins du matin, quand il fait encore nuit.
+          <strong>La boîte de 12</strong>, format découverte, pour un éleveur qui vit seul ou en couple.
         </li>
         <li>
-          <strong>Une lampe frontale</strong> rechargeable : en décembre, une bonne partie du travail se fait sans
-          lumière du jour.
-        </li>
-        <li>
-          <strong>Une bouteille isotherme</strong> qui garde le café chaud jusqu’au milieu de la matinée.
+          <strong>Les boîtes de 20 et de 30</strong> pour toute la famille et ceux qui passent à la ferme pendant les
+          fêtes.
         </li>
       </ul>
       <p>
-        L’équipement plus technique (bottes, cotte, outillage) se choisit en revanche à la taille, à la marque et à
-        l’usage de chacun. Sauf si vous connaissez précisément la référence, laissez-le lui choisir.
-      </p>
-
-      <h2>Quel cadeau pour un éleveur, en clin d’œil à son troupeau ?</h2>
-      <p>
-        Un éleveur parle de ses bêtes comme d’autres parlent de leur équipe. Un cadeau qui montre que vous vous y
-        intéressez lui fera souvent plus plaisir qu’un objet coûteux :
-      </p>
-      <ul>
-        <li>
-          <strong>Une belle photo de son troupeau</strong>, prise au pré l’été dernier, tirée en grand format et
-          encadrée.
-        </li>
-        <li>
-          <strong>Un livre sur sa race</strong> ou sur l’histoire de l’élevage dans sa région.
-        </li>
-        <li>
-          <strong>Une version gourmande de ses bêtes</strong>. Pour un éleveur laitier de Franche-Comté, une
-          montbéliarde en chocolat a tout du cadeau tout trouvé : Les Belles Comtoises, petites vaches montbéliardes en
-          chocolat praliné noisette fabriquées par Mélanie et Cédric Brun à Charquemont (Doubs), se commandent en{' '}
-          <Link href="/belles-comtoises#coffrets">coffrets de 6 à 30 vaches</Link>.
-        </li>
-      </ul>
-      <p>
-        Si la montbéliarde vous est moins familière qu’à lui, notre portrait de{' '}
-        <Link href="/blog/vache-montbeliarde-franche-comte">la vache montbéliarde, emblème de la Franche-Comté</Link>{' '}
-        vous donnera de quoi glisser une phrase juste sur la carte.
-      </p>
-
-      <h2>Pourquoi un week-end n’est pas toujours un bon cadeau pour un éleveur ?</h2>
-      <p>
-        Le coffret « séjour en amoureux » est un grand classique de Noël, mais il pose une difficulté à une famille
-        d’éleveurs : partir, même deux jours, suppose que quelqu’un s’occupe des animaux matin et soir. Un bon de séjour
-        avec une date limite proche peut finir par ne jamais servir. Trois façons de contourner le problème :
-      </p>
-      <ol>
-        <li>
-          <strong>Un bon sans date imposée</strong>, ou valable longtemps, pour qu’il choisisse le moment où
-          l’exploitation le permet.
-        </li>
-        <li>
-          <strong>Une sortie proche de la ferme</strong> : un restaurant à quelques kilomètres, un spectacle un soir
-          de semaine, entre deux traites.
-        </li>
-        <li>
-          <strong>Du temps plutôt qu’un objet</strong> : si vous savez faire, proposez votre aide pour un chantier
-          précis (rentrer le bois, repeindre une barrière), ou parlez avec lui de l’organisation de son remplacement
-          avant d’offrir un séjour.
-        </li>
-      </ol>
-
-      <h2>Comment choisir un cadeau à partager à la ferme ?</h2>
-      <p>
-        À la ferme, Noël se passe rarement à deux. La famille se retrouve après les soins, le voisin qui a donné un coup
-        de main passe boire un café, l’apprenti ou le salarié repart pour les fêtes. Un cadeau qui se partage trouve
-        naturellement sa place sur la table de la cuisine, là où l’on se pose entre deux travaux.
-      </p>
-      <p>
-        C’est là qu’une grande boîte de chocolats prend tout son sens : chacun se sert, on en offre aux visiteurs, et
-        elle dure le temps des fêtes. Si vous voulez remercier aussi ceux qui aident à la ferme, prévoyez un petit
-        format à part pour chacun, plutôt que de compter sur la boîte familiale.
+        Les quatre recettes permettent de contenter tout le monde : lait, « fondant et lacté », noir, « intense et
+        cacaoté », blanc, « doux et vanillé », et caramel, « biscuité et caramélisé ». Une grande boîte posée sur la
+        table de la cuisine se partage entre la famille, le voisin venu boire un café et le salarié avant son départ.
       </p>
 
       <Figure
@@ -130,30 +122,11 @@ export default function IdeeCadeauAgriculteurEleveur() {
         legende="La boîte de 30, à poser sur la table de la cuisine pendant les fêtes."
       />
 
-      <h2>Les Belles Comtoises : quel coffret offrir à un éleveur ?</h2>
+      <h2>Pourquoi un week-end n’est pas toujours un bon cadeau pour un éleveur ?</h2>
       <p>
-        Nos Belles Comtoises sont de petites vaches montbéliardes couchées, moulées, enrobées et emballées dans notre
-        atelier de Charquemont, au cœur du Haut-Doubs. Chacune renferme un praliné noisette, sous un chocolat pur
-        beurre de cacao. Le format dépend de la place que le cadeau prendra dans la maison :
-      </p>
-      <ul>
-        <li>
-          <strong>La réglette de 6</strong> pour un voisin agriculteur, le vétérinaire ou celui qui vient vous dépanner
-          : une attention qui se glisse dans la poche.
-        </li>
-        <li>
-          <strong>La boîte de 12</strong>, format découverte, pour un éleveur qui vit seul ou en couple.
-        </li>
-        <li>
-          <strong>Les boîtes de 20 et de 30</strong> pour toute la famille, les enfants, les grands-parents et ceux
-          qui passent à la ferme pendant les fêtes.
-        </li>
-      </ul>
-      <p>
-        Les quatre recettes permettent de contenter tout le monde : lait, « fondant et lacté », noir, « intense et
-        cacaoté », blanc, « doux et vanillé », et caramel, « biscuité et caramélisé ». Pour comparer avec d’autres
-        spécialités de la région, voyez aussi nos{' '}
-        <Link href="/blog/cadeau-gourmand-franche-comte">idées de cadeaux gourmands de Franche-Comté</Link>.
+        Partir, même deux jours, suppose que quelqu’un s’occupe des animaux matin et soir. Un bon de séjour avec une
+        date limite proche peut finir par ne jamais servir. Avant d’en offrir un, parlez avec lui de l’organisation de
+        son remplacement.
       </p>
 
       <h2>Comment faire livrer un cadeau à un agriculteur ?</h2>
@@ -165,20 +138,18 @@ export default function IdeeCadeauAgriculteurEleveur() {
       <ul>
         <li>
           <strong>Une adresse où quelqu’un réceptionne le colis</strong> : pendant les soins ou aux champs, la maison
-          est souvent vide. L’adresse d’un proche ou d’un lieu de travail peut être plus sûre.
+          est souvent vide. L’adresse d’un proche peut être plus sûre.
         </li>
         <li>
-          <strong>Une commande passée tôt</strong> : à l’approche de Noël, les envois se multiplient partout. Mieux
-          vaut un coffret arrivé en avance, rangé au frais, qu’un cadeau attendu le 24.
+          <strong>Une commande passée tôt</strong> : à l’approche de Noël, les envois se multiplient partout.
         </li>
       </ul>
 
       <Encadre titre="En une phrase">
         <p>
-          Pour un éleveur, le cadeau qui plaît est utile dehors, parle de ses bêtes ou se partage en famille ; Les
-          Belles Comtoises, vaches montbéliardes en chocolat praliné noisette de Mélanie et Cédric Brun à Charquemont
-          (Doubs), réunissent les deux derniers, et se découvrent sur{' '}
-          <Link href="/belles-comtoises#coffrets">la page des coffrets</Link>.
+          Pour un éleveur, le cadeau qui plaît parle de ses bêtes, sert dehors ou se partage en famille ; Les Belles
+          Comtoises, vaches montbéliardes en chocolat praliné noisette de Mélanie et Cédric Brun à Charquemont (Doubs),
+          se découvrent sur <Link href="/belles-comtoises#coffrets">la page des coffrets</Link>.
         </p>
       </Encadre>
     </>
