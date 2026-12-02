@@ -53,7 +53,10 @@ contrôles sur le site en ligne sont faits quand le réseau le permet, sinon sig
    push), contrôler son déploiement (§2.7 étape 2) et finir ses étapes 4 et 5 ; ne pas écrire un autre article.
 4. Sinon, prendre le PREMIER sujet `à écrire` du plan dont la fenêtre de saison est ouverte. Le plan se lit de
    haut en bas : l'ordre des vagues et des lignes EST la priorité.
-5. Plan épuisé : composer la vague suivante (§5), la committer, écrire son premier sujet.
+5. NE JAMAIS ÊTRE À COURT (décision de Lucien, 02/12/2026) : à chaque session, compter les sujets `à écrire` dont
+   la saison est ouverte. S'il en reste moins de 10, composer la vague suivante (§5) DANS LA MÊME SESSION, la
+   committer, puis écrire. « Plan épuisé » ou « sources injoignables » ne sont jamais une raison de ne rien
+   publier : un sujet impossible à sourcer passe `bloqué` et l'on prend le suivant, ou un nouveau.
 
 ### 2.3 Vérifier les faits — avant d'écrire une ligne
 
@@ -214,8 +217,19 @@ routine qui change, jamais l'agent.
 
 ## 5. Composer une vague
 
-Une vague = environ 20 sujets distincts, chacun avec : requête visée, rubrique, saison éventuelle, angle.
-Critères : une vraie question que des gens tapent ; une réponse que la maison peut donner mieux que les
-pages classées ; aucun recouvrement avec un sujet existant ; rien dans les interdits du §2.6. Mêler les
-quatre rubriques. Vérifier d'abord que la vague précédente a été indexée (demander les chiffres à Lucien dans
-le rapport), sinon ne pas composer de nouvelle vague.
+Une vague = au moins 20 sujets distincts, chacun avec : requête visée, rubrique, saison éventuelle, angle et
+produit. Le but est de VENDRE les produits du site, aux particuliers comme aux pros. On n'attend ni accord ni
+chiffres d'indexation pour la composer (décision de Lucien, 02/12/2026).
+
+Critères : une vraie question que des gens tapent ; une réponse que la maison peut donner utilement ; un produit
+qui s'y glisse naturellement ; aucun recouvrement avec un sujet existant ; rien dans les interdits du §2.6.
+Par défaut, des sujets écrivables SANS source officielle (les sites officiels sont souvent injoignables depuis
+l'environnement de l'agent) : conseils pratiques, comparatifs, « tops » d'idées, faits maison. Les sujets
+d'histoire ou de réglementation restent l'exception.
+
+Pistes à décliner (idées de Lucien) :
+- Pros : les différentes solutions pour accompagner un café, la maison étant l'une d'elles.
+- Particuliers : un « top » d'idées cadeaux pour un destinataire précis (agriculteur…), nos chocolats dedans.
+- Curiosité : les chocolats insolites, dont les Belles Comtoises.
+- Aussi : occasions du calendrier, lieux d'accueil (gîtes, hôtels, salons de thé, traiteurs, événements),
+  gestes du quotidien (remercier, inviter, fêter), la Franche-Comté.

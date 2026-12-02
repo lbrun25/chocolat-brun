@@ -4,6 +4,41 @@ Tenu à jour par l'agent rédacteur (voir `charte-redacteur.md`). Statuts : `à 
 L'agent prend le premier sujet `à écrire` dont la saison est ouverte (colonne « Saison »), en lisant le plan de
 haut en bas : l’ordre est la priorité.
 
+## Vague 3 (créée le 02/12/2026, PRIORITAIRE)
+
+But : VENDRE les produits du site, particuliers et pros. Sujets écrivables sans source officielle : conseils
+pratiques, comparatifs et « tops » d’idées où nos produits ont une vraie place, plus les faits maison. Les
+lignes dont la saison est fermée sont sautées. Ordre = priorité.
+
+| # | Slug visé | Requête | Rubrique | Saison | Angle et produit | Statut |
+|---|-----------|---------|----------|--------|------------------|--------|
+| M1 | `chocolats-insolites-idees` | chocolat insolite, chocolat original à offrir | Conseils | — | Tour des chocolats qui surprennent : formes (animaux, objets), saveurs inattendues, mises en scène ; sans marque ni invention. Les Belles Comtoises, vaches montbéliardes en chocolat, en bonne place. Idée de Lucien. | à écrire |
+| M2 | `que-servir-avec-le-cafe-restaurant` | que servir avec le café au restaurant, accompagnement café | Professionnels | — | Comparatif des solutions : biscuit sec, chocolat emballé, fruit confit enrobé, grains de café, mignardise maison ; service, stockage, coût en temps (sans prix). La maison comme solution : quatre gammes pros. Ne pas refaire `chocolat-cafe-restaurant-hotel` ni `mignardises-cafe-gourmand-restaurant`. Idée de Lucien. | à écrire |
+| M3 | `cadeau-original-passionne-de-campagne` | cadeau original campagne, cadeau pour quelqu’un qui aime la campagne | Conseils | nov.–déc. | Top d’idées pour un citadin nostalgique de la campagne ou un néo-rural, Belles Comtoises dans le top. Ne pas refaire les articles agriculteur et amoureux des vaches. | à écrire |
+| M4 | `cadeau-noel-derniere-minute-chocolat` | cadeau de Noël dernière minute | Conseils | déc. | Top des solutions quand le temps manque : retrait en boutique à Charquemont, colis (délais de faits-maison, sans date limite inventée), idées immédiates. | à écrire |
+| M5 | `cadeau-beaux-parents-noel` | cadeau Noël beaux-parents | Conseils | nov.–déc. | Cadeau qui fait bonne impression sans en faire trop, première fois ou non ; top d’idées, coffret de 20. | à écrire |
+| M6 | `cadeau-gourmand-famille-nombreuse` | cadeau à partager Noël famille | Conseils | nov.–déc. | Un cadeau pour toute une tablée : comment dimensionner, quatre recettes, boîte de 30. | à écrire |
+| M7 | `petit-cadeau-chocolat-table-de-noel` | petit cadeau invité table de Noël, cadeau d’assiette | Conseils | nov.–déc. | Cadeaux d’assiette et marque-places gourmands, comment répartir un coffret. Ne pas refaire `cadeau-invite-repas-de-noel` (cadeau à l’hôte). | à écrire |
+| M8 | `chocolat-accueil-chambre-d-hotes` | cadeau de bienvenue chambre d’hôtes, attention d’accueil gîte | Professionnels | — | Pour gîtes et chambres d’hôtes : plateau d’accueil, quantités, gammes pros. Distinct du chocolat sur l’oreiller. | à écrire |
+| M9 | `chocolat-salon-de-the-accompagnement` | que servir avec le thé salon de thé | Professionnels | — | Accompagner thés et infusions : orangettes, petits beurres ; carte et présentation. | à écrire |
+| M10 | `mignardise-traiteur-buffet-chocolat` | mignardises chocolat traiteur buffet cocktail | Professionnels | — | Traiteurs : buffet et cocktail, quantités par personne, tenue, emballage individuel. | à écrire |
+| M11 | `chocolat-fin-de-repas-restaurant-addition` | petite attention avec l’addition restaurant | Professionnels | — | Le geste au moment de l’addition : options, moment, mise en œuvre par l’équipe. | à écrire |
+| M12 | `cadeau-seminaire-entreprise-gourmand` | cadeau séminaire entreprise, goodies gourmands événement | Professionnels | — | Séminaires, salons, accueil visiteurs : ce qui se distribue facilement ; poissons et petits beurres emballés. Distinct des cadeaux clients de fin d’année. | à écrire |
+| M13 | `cadeau-remerciement-gourmand` | cadeau de remerciement original | Conseils | — | Remercier un voisin, un proche qui a rendu service : top d’idées, réglette de 6. | à écrire |
+| M14 | `cadeau-anniversaire-gourmand-original` | cadeau anniversaire gourmand original | Conseils | — | Top d’idées gourmandes selon la personne, Belles Comtoises livrées chez elle. | à écrire |
+| M15 | `cadeau-depart-retraite-agriculteur` | cadeau départ à la retraite agriculteur éleveur | Conseils | — | Marquer la fin d’une vie de ferme : souvenirs, cadeau collectif, clin d’œil au troupeau. Distinct du cadeau de Noël agriculteur. | à écrire |
+| M16 | `souvenir-gourmand-franche-comte` | souvenir à rapporter de Franche-Comté | Terroir | — | Top des souvenirs qui voyagent bien depuis le Haut-Doubs. Distinct de `cadeau-gourmand-franche-comte` (angle touriste, bagages). | à écrire |
+| M17 | `cadeau-franc-comtois-expatrie` | cadeau pour un Franc-Comtois loin de chez lui | Terroir | — | Envoyer un bout de région à quelqu’un parti ailleurs en France. | à écrire |
+| M18 | `lots-tombola-kermesse-gourmands` | idée lot tombola gourmand, lots kermesse association | Conseils | — | Composer les lots d’une association : gros et petits lots, formats des coffrets. | à écrire |
+| M19 | `cadeau-mariage-invites-chocolat-restauration` | chocolats pour réception mariage traiteur | Professionnels | mars–sept. | Pour traiteurs et salles de réception : le chocolat au café du mariage. | à écrire |
+| M20 | `degustation-chocolat-a-la-maison` | organiser une dégustation de chocolat chez soi | Conseils | — | Atelier ludique avec les quatre recettes : ordre, questions à se poser. Aucune allégation santé. | à écrire |
+| M21 | `cadeau-saint-nicolas-enfants-chocolat` | cadeau Saint-Nicolas enfant chocolat | Terroir | nov.–6 déc. | Idées pratiques pour le 6 décembre, sans refaire l’histoire traitée dans `chocolats-de-noel-traditions`. | à écrire |
+| M22 | `chocolat-nouvel-an-voeux` | cadeau de vœux début d’année gourmand | Conseils | 26 déc.–janv. | Cadeaux de janvier : vœux, retrouvailles, rattraper un Noël manqué. | à écrire |
+| M23 | `cadeau-fete-des-grands-meres-chocolat` | cadeau fête des grands-mères chocolat | Conseils | janv.–mars | Idées pour la fête des grands-mères, coffret livré chez elle. | à écrire |
+| M24 | `cadeau-fete-des-meres-gourmand` | cadeau fête des mères gourmand | Conseils | avr.–mai | Top d’idées gourmandes, livraison directe. | à écrire |
+| M25 | `cadeau-fete-des-peres-gourmand` | cadeau fête des pères gourmand | Conseils | mai–juin | Top d’idées gourmandes pour un père. | à écrire |
+| M26 | `chocolat-terrasse-ete-restaurant` | chocolat l’été en terrasse restaurant | Professionnels | avr.–juin | Servir un chocolat avec le café quand il fait chaud : stockage, quantités sorties, alternatives. | à écrire |
+
 ## Vague Noël 2026 (créée le 18/11/2026, PRIORITAIRE jusqu’au 20/12)
 
 Idées cadeaux, à la demande de Lucien : un article par jour, chacun mène au produit indiqué (charte §2.5,
