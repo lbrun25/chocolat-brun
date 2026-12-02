@@ -327,3 +327,20 @@ pièces » présenté comme un conseil de la maison, pas comme une règle. Aucun
 - Image de couverture : poissons/terrasse-cafe.jpg (1400 × 1400, lu avec identify), tasse « Café » sur soucoupe avec
   un chocolat en sachet brun marqué « Chocolat », table de terrasse au bord de la mer. Figure : orangettes/orangette-the.webp
   (1535 × 1024), orangette en sachet transparent devant une tasse de thé en verre.
+
+## chocolats-insolites-idees (02/12/2026)
+
+Article de conseils (typologie de l'insolite : forme, saveur, texture, présentation, histoire ; à qui offrir quoi ;
+éviter le gadget) : aucun fait historique, réglementaire ni technique sourcé à citer. Recherche (WebSearch « chocolat
+insolite original à offrir idées » et « chocolat en forme originale cadeau surprenant », 02/12/2026) : pages classées
+= listes de produits de marques et comparateurs de box (formes d'outils, d'ustensiles, saveurs curry, huître,
+piment) ; aucune n'explique ce qui rend un chocolat insolite ni comment choisir selon la personne ; angle retenu :
+la typologie et le choix, sans aucune marque ni produit tiers nommé. Saveurs citées (poivre, piment, thé, lavande,
+romarin, passion, yuzu, sel) comme exemples courants du métier, sans attribution.
+
+- Maison : Mélanie et Cédric Brun, atelier de Charquemont (Doubs, Haut-Doubs), moulage, enrobage et emballage →
+  faits-maison.md
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, coffrets de 6, 12, 20,
+  30, quatre recettes et leurs notes, livraison chez le destinataire en France métropolitaine → lib/belles-comtoises.ts,
+  faits-maison.md
+- Image de couverture : comtoises/vache-caramel.jpg (900 × 769, lu avec file), Belle Comtoise caramel sur fond blanc.

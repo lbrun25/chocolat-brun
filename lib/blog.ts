@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'chocolats-insolites-idees',
+    titre: 'Chocolats insolites : formes, saveurs et textures qui surprennent, et comment bien les offrir',
+    titreSeo: 'Chocolat insolite : idées de chocolats originaux à offrir',
+    description:
+      'Chocolat insolite à offrir : les cinq façons de surprendre (forme, saveur, texture, présentation, histoire), à qui les offrir et comment éviter le gadget.',
+    extrait:
+      'Une vache au lieu d’une bouchée ronde, du poivre là où l’on attend du sucré, un croquant inattendu : les familles de chocolats insolites, ce que chacune vaut en cadeau, à qui l’offrir, et comment surprendre sans sacrifier le goût.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-02',
+    image: {
+      src: '/images/comtoises/vache-caramel.jpg',
+      alt: 'Une Belle Comtoise au chocolat caramel sur fond blanc : petite vache couchée, tête tournée vers l’avant, cornes, oreilles, naseaux et taches de la robe moulés en relief',
+      width: 900,
+      height: 769,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['chocolat insolite', 'chocolat original à offrir', 'chocolat original', 'chocolat en forme d’animal', 'cadeau chocolat original', 'vache en chocolat'],
+    liens: ['idee-cadeau-amoureux-des-vaches', 'praline-gianduja-difference'],
+  },
+  {
     slug: 'mignardises-cafe-gourmand-restaurant',
     titre: 'Café gourmand au restaurant : combien de mignardises, comment les équilibrer et quelle place pour le chocolat',
     titreSeo: 'Café gourmand : composer les mignardises au restaurant',
