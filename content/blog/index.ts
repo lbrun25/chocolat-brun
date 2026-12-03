@@ -23,6 +23,7 @@ import EnvoyerDesChocolatsParLaPoste, { faq as faqEnvoyerChocolats } from './env
 import ChocolatOreillerHotel, { faq as faqOreillerHotel } from './chocolat-oreiller-hotel-attention-client'
 import MignardisesCafeGourmandRestaurant, { faq as faqCafeGourmand } from './mignardises-cafe-gourmand-restaurant'
 import ChocolatsInsolitesIdees, { faq as faqInsolites } from './chocolats-insolites-idees'
+import QueServirAvecLeCafeRestaurant, { faq as faqQueServirCafe } from './que-servir-avec-le-cafe-restaurant'
 import CalendrierDeLAventChocolat from './calendrier-de-l-avent-chocolat'
 import OrangettesChocolatNoir from './orangettes-chocolat-noir'
 import DattesChocolateesNoel2026 from './dattes-chocolatees-noel-2026'
@@ -53,6 +54,7 @@ export const contenus: Record<string, ContenuArticle> = {
   'chocolat-oreiller-hotel-attention-client': { Corps: ChocolatOreillerHotel, faq: faqOreillerHotel },
   'mignardises-cafe-gourmand-restaurant': { Corps: MignardisesCafeGourmandRestaurant, faq: faqCafeGourmand },
   'chocolats-insolites-idees': { Corps: ChocolatsInsolitesIdees, faq: faqInsolites },
+  'que-servir-avec-le-cafe-restaurant': { Corps: QueServirAvecLeCafeRestaurant, faq: faqQueServirCafe },
   'calendrier-de-l-avent-chocolat': { Corps: CalendrierDeLAventChocolat },
   'orangettes-chocolat-noir': { Corps: OrangettesChocolatNoir },
   'dattes-chocolatees-noel-2026': { Corps: DattesChocolateesNoel2026 },

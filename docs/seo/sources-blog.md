@@ -344,3 +344,23 @@ romarin, passion, yuzu, sel) comme exemples courants du métier, sans attributio
   30, quatre recettes et leurs notes, livraison chez le destinataire en France métropolitaine → lib/belles-comtoises.ts,
   faits-maison.md
 - Image de couverture : comtoises/vache-caramel.jpg (900 × 769, lu avec file), Belle Comtoise caramel sur fond blanc.
+
+## que-servir-avec-le-cafe-restaurant (03/12/2026)
+
+Comparatif professionnel (biscuit sec emballé, petit chocolat emballé, confiserie enrobée, mignardise maison, rien) :
+aucun fait historique, réglementaire ni technique sourcé à citer. Recherche (WebSearch « que servir avec le café au
+restaurant accompagnement café » et « accompagnement café restaurant biscuit chocolat spéculoos mignardise
+professionnel », 03/12/2026) : pages classées = définitions du café gourmand, fiches de grossistes (biscuits
+individuels par cartons) et blogs de marques sur l'accord café-chocolat ; aucune ne compare les solutions selon le
+service, le stockage et l'image. Angle retenu : grille de cinq questions puis option par option, sans marque ni prix.
+Origine du café gourmand NON citée (même raison que pour `mignardises-cafe-gourmand-restaurant`). « Usage courant en
+France » présenté sans chiffre.
+
+- Gammes pros : poissons 4 g, petits beurres 6 g (lait, noir, noir au café, blanc), notes « fondant et généreux »,
+  « puissant et équilibré » ; orangettes enrobées de chocolat noir ; grains de café enrobés de chocolat noir, 3 par
+  sachet ; emballés individuellement ; tarifs réservés aux comptes SIRET ; livraison en France métropolitaine →
+  lib/catalogue.ts, docs/seo/faits-maison.md
+- Maison : Mélanie et Cédric Brun, atelier de Charquemont (Doubs), moulage, enrobage et emballage → faits-maison.md
+- Image de couverture : accueil/cafe.webp (900 × 700, lu dans l'en-tête VP8X), expresso en tasse de verre, sachet brun
+  « Chocolat », cuillère, deux grains de café. Figure : petits-beurres/ambiance.jpg (1400 × 417, lu avec file), petits
+  beurres en chocolat entre une tasse de thé et un expresso, sachet « Chocolat », grains de café.

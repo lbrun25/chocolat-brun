@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'que-servir-avec-le-cafe-restaurant',
+    titre: 'Que servir avec le café au restaurant ? Biscuit, chocolat, confiserie ou mignardise : le comparatif',
+    titreSeo: 'Que servir avec le café au restaurant ? Le comparatif',
+    description:
+      'Que servir avec le café au restaurant : biscuit, petit chocolat, orangette, grains de café ou mignardise maison comparés selon le service, le stockage, l’image.',
+    extrait:
+      'Biscuit sec, petit chocolat emballé, orangette, grains de café enrobés, mignardise maison ou rien du tout : les cinq façons d’accompagner le café, ce que chacune demande à l’équipe pendant le service, et laquelle convient à quel établissement.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-03',
+    image: {
+      src: '/images/accueil/cafe.webp',
+      alt: 'Expresso dans une tasse en verre sur sa soucoupe, avec un petit chocolat dans son sachet brun marqué « Chocolat », une cuillère et deux grains de café',
+      width: 900,
+      height: 700,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['que servir avec le café', 'accompagnement café restaurant', 'que servir avec le café au restaurant', 'biscuit pour café restaurant', 'chocolat pour café', 'mignardise café'],
+    liens: ['chocolat-cafe-restaurant-hotel', 'mignardises-cafe-gourmand-restaurant'],
+  },
+  {
     slug: 'chocolats-insolites-idees',
     titre: 'Chocolats insolites : formes, saveurs et textures qui surprennent, et comment bien les offrir',
     titreSeo: 'Chocolat insolite : idées de chocolats originaux à offrir',
