@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-original-passionne-de-campagne',
+    titre: 'Cadeau original pour quelqu’un qui aime la campagne : top 10 des idées, du nichoir aux vaches en chocolat',
+    titreSeo: 'Cadeau original campagne : 10 idées pour un passionné',
+    description:
+      'Cadeau original pour quelqu’un qui aime la campagne : citadin rêveur, néo-rural, jardinier ou promeneur, 10 idées utiles au grand air et celles à éviter.',
+    extrait:
+      'Nichoir, graines anciennes, atelier chez un artisan, week-end au vert ou vaches en chocolat : dix idées de cadeaux pour un citadin qui rêve de verdure, un néo-rural, un jardinier ou un promeneur, et les cadeaux « champêtres » qui finissent au grenier.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-05',
+    image: {
+      src: '/images/accueil/belles-comtoises-paille.webp',
+      alt: 'Quatre Belles Comtoises posées dans la paille : petites vaches couchées en chocolat blanc, caramel, au lait et noir, cornes, naseaux et taches moulés en relief',
+      width: 1536,
+      height: 1024,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau original campagne', 'cadeau pour quelqu’un qui aime la campagne', 'cadeau néo-rural', 'cadeau amoureux de la nature', 'vache en chocolat'],
+    liens: ['idee-cadeau-amoureux-des-vaches', 'cadeau-gourmand-franche-comte'],
+  },
+  {
     slug: 'que-servir-avec-le-cafe-restaurant',
     titre: 'Que servir avec le café au restaurant ? Biscuit, chocolat, confiserie ou mignardise : le comparatif',
     titreSeo: 'Que servir avec le café au restaurant ? Le comparatif',

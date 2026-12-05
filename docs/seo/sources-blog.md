@@ -364,3 +364,19 @@ France » présenté sans chiffre.
 - Image de couverture : accueil/cafe.webp (900 × 700, lu dans l'en-tête VP8X), expresso en tasse de verre, sachet brun
   « Chocolat », cuillère, deux grains de café. Figure : petits-beurres/ambiance.jpg (1400 × 417, lu avec file), petits
   beurres en chocolat entre une tasse de thé et un expresso, sachet « Chocolat », grains de café.
+
+## cadeau-original-passionne-de-campagne (05/12/2026)
+
+Top d’idées cadeaux (citadin qui rêve de verdure, néo-rural, jardinier, promeneur) : aucun fait historique,
+réglementaire ni technique sourcé à citer. Recherche (WebSearch « cadeau original pour quelqu’un qui aime la
+campagne », 05/12/2026) : pages classées = boutiques de séjours et de coffrets d’expériences (week-end champêtre,
+cabanes, balades nature) et catalogues d’objets nature ; aucune ne distingue les profils ni ne dit quoi éviter.
+Angle retenu : profils, top 10 générique sans marque ni prix, focus néo-rural, cadeaux à éviter. Distinct de
+`idee-cadeau-amoureux-des-vaches` (passion des vaches) et `idee-cadeau-agriculteur-eleveur` (métier).
+
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, moulage, enrobage et
+  emballage à Charquemont (Doubs), coffrets de 6, 12, 20, 30 et leurs noms de format, quatre recettes et leurs notes,
+  livraison chez le destinataire en Colissimo avec suivi, France métropolitaine → lib/belles-comtoises.ts,
+  docs/seo/faits-maison.md
+- Image de couverture et figure : accueil/belles-comtoises-paille.webp (1536 × 1024, lu avec PIL), quatre Belles
+  Comtoises blanc, caramel, lait et noir dans la paille.
