@@ -380,3 +380,22 @@ Angle retenu : profils, top 10 générique sans marque ni prix, focus néo-rural
   docs/seo/faits-maison.md
 - Image de couverture et figure : accueil/belles-comtoises-paille.webp (1536 × 1024, lu avec PIL), quatre Belles
   Comtoises blanc, caramel, lait et noir dans la paille.
+
+## cadeau-noel-derniere-minute-chocolat (06/12/2026)
+
+Conseils pratiques (cadeau selon le temps restant, calcul d’un délai de livraison, cadeau annoncé) : aucun fait
+historique, réglementaire ni technique sourcé à citer. Recherche (WebSearch « cadeau de Noël dernière minute idées »,
+06/12/2026) : pages classées = listes de produits de presse et de marchands (jeux, coffrets beauté, box expériences,
+cartes-cadeaux, livraison rapide en ligne) ; aucune n’organise les idées selon le temps qui reste ni n’explique
+comment calculer un délai de livraison. Angle retenu : trois situations (plus d’une semaine, deux à six jours, moins
+de deux jours), calcul du délai, cadeau annoncé, erreurs à éviter. Retrait en boutique NON évoqué (absent de
+faits-maison.md). Aucune date limite de commande citée.
+
+- Délais : préparation « sous 24 à 48 h, du mercredi au vendredi », Colissimo avec suivi, 2 jours ouvrés
+  d’acheminement → constantes DELAI_PREPARATION, TRANSPORTEUR, DELAI_ACHEMINEMENT_JOURS importées de lib/shipping.ts,
+  docs/seo/faits-maison.md
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, moulage, enrobage et
+  emballage à Charquemont (Doubs), coffrets de 6, 12, 20, 30, quatre recettes et leurs notes, adresse du
+  destinataire saisie au paiement, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Image de couverture et figure : comtoises/coffret-20-ouvert.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte
+  sur l’herbe, colonnes lait, caramel, blanc, noir, couvercle blanc à taches brun-rouge.

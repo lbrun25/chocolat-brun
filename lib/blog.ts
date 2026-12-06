@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-noel-derniere-minute-chocolat',
+    titre: 'Cadeau de Noël de dernière minute : que offrir selon le temps qui reste, de la livraison au cadeau annoncé',
+    titreSeo: 'Cadeau de Noël dernière minute : que offrir à temps',
+    description:
+      'Cadeau de Noël de dernière minute : quoi offrir selon les jours qui restent, comment calculer si un colis arrivera à temps, et l’astuce du cadeau annoncé.',
+    extrait:
+      'Une semaine, trois jours ou quelques heures avant le réveillon : ce qu’on peut encore faire livrer, acheter sur place ou fabriquer, comment calculer vraiment un délai de livraison, et comment annoncer un cadeau qui arrivera après Noël.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-06',
+    image: {
+      src: '/images/comtoises/coffret-20-ouvert.jpg',
+      alt: 'Boîte de vingt Belles Comtoises ouverte sur l’herbe : quatre rangées de petites vaches en chocolat au lait, caramel, blanc et noir, couvercle blanc à grandes taches brun-rouge posé derrière',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 7,
+    motsCles: ['cadeau de Noël dernière minute', 'idée cadeau Noël dernière minute', 'cadeau Noël livraison rapide', 'colis arrivera-t-il avant Noël', 'cadeau annoncé Noël'],
+    liens: ['cadeau-noel-grands-parents-a-distance', 'envoyer-des-chocolats-par-la-poste'],
+  },
+  {
     slug: 'cadeau-original-passionne-de-campagne',
     titre: 'Cadeau original pour quelqu’un qui aime la campagne : top 10 des idées, du nichoir aux vaches en chocolat',
     titreSeo: 'Cadeau original campagne : 10 idées pour un passionné',
