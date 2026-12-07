@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-beaux-parents-noel',
+    titre: 'Cadeau de Noël pour ses beaux-parents : idées qui plaisent, premier Noël et cadeaux à éviter',
+    titreSeo: 'Cadeau Noël beaux-parents : idées sans faux pas',
+    description:
+      'Cadeau de Noël pour ses beaux-parents : huit idées pour le couple, comment choisir la première fois, un cadeau commun ou deux, et les erreurs à éviter.',
+    extrait:
+      'Gourmandise d’artisan, produit de votre région, sortie à deux ou album photo : les cadeaux qui font plaisir à des beaux-parents, les questions à poser à votre conjoint avant un premier Noël, et ce qu’il vaut mieux ne pas offrir.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-07',
+    image: {
+      src: '/images/comtoises/coffret-20-detail.jpg',
+      alt: 'Boîte de Belles Comtoises ouverte sur l’herbe : trois colonnes de petites vaches en chocolat au lait, blanc, caramel et noir, couvercle blanc à grandes taches brun-roux posé derrière',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau Noël beaux-parents', 'cadeau belle-mère Noël', 'cadeau beau-père Noël', 'premier Noël belle-famille', 'cadeau pour le couple'],
+    liens: ['cadeau-invite-repas-de-noel', 'cadeau-noel-grands-parents-a-distance'],
+  },
+  {
     slug: 'cadeau-noel-derniere-minute-chocolat',
     titre: 'Cadeau de Noël de dernière minute : que offrir selon le temps qui reste, de la livraison au cadeau annoncé',
     titreSeo: 'Cadeau de Noël dernière minute : que offrir à temps',

@@ -399,3 +399,22 @@ faits-maison.md). Aucune date limite de commande citée.
   destinataire saisie au paiement, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
 - Image de couverture et figure : comtoises/coffret-20-ouvert.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte
   sur l’herbe, colonnes lait, caramel, blanc, noir, couvercle blanc à taches brun-rouge.
+
+## cadeau-beaux-parents-noel (07/12/2026)
+
+Conseils pratiques (idées pour le couple, premier Noël dans la belle-famille, cadeau commun ou séparé, cadeaux à
+éviter, beaux-parents séparés) : aucun fait historique, réglementaire ni technique sourcé à citer. Recherche
+(WebSearch « cadeau Noël beaux-parents idées première fois » et « que offrir à sa belle-mère pour Noël sans se
+tromper », 07/12/2026) : pages classées = listes de produits de marchands et de comparateurs (parfums, cosmétiques,
+bougies, thé, fauteuil massant, coffrets expériences), souvent séparées belle-mère / beau-père ; peu de méthode
+(questions à poser au conjoint, alignement sur les usages de la famille, équilibre entre les deux familles, familles
+recomposées). Angle retenu : cadeau commun au couple, méthode du premier Noël, à éviter (intime, cadeau à message).
+Distinct de `cadeau-invite-repas-de-noel` (cadeau d’hôte, renvoyé par lien) et de
+`cadeau-noel-grands-parents-a-distance` (livraison à distance, renvoyé par lien).
+
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, moulage, enrobage et
+  emballage à Charquemont (Doubs), maître artisan chocolatier depuis 1999, coffrets de 6, 12, 20, 30 et leurs noms de
+  format, quatre recettes et leurs notes, adresse du destinataire saisie au paiement, Colissimo avec suivi, France
+  métropolitaine, préparation du mercredi au vendredi → lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-20-detail.jpg (1200 × 1600, lu avec file), boîte ouverte sur l’herbe, trois
+  colonnes de vaches lait, blanc/caramel, noir, couvercle blanc à taches brun-roux.
