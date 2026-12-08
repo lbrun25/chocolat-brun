@@ -418,3 +418,20 @@ Distinct de `cadeau-invite-repas-de-noel` (cadeau d’hôte, renvoyé par lien) 
   métropolitaine, préparation du mercredi au vendredi → lib/belles-comtoises.ts, docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-20-detail.jpg (1200 × 1600, lu avec file), boîte ouverte sur l’herbe, trois
   colonnes de vaches lait, blanc/caramel, noir, couvercle blanc à taches brun-roux.
+
+## cadeau-gourmand-famille-nombreuse (08/12/2026)
+
+Conseils pratiques (idées de cadeau commun, dimensionner une boîte selon la tablée, goûts de chacun, cadeau
+collectif entre frères et sœurs, garder la boîte pendant les fêtes) : aucun fait historique, réglementaire ni
+technique sourcé à citer. Recherche (WebSearch « cadeau à partager Noël famille idée gourmande », 08/12/2026) :
+pages classées = listes génériques de cadeaux gourmands (Migros/Famigros, Demotivateur, Citizenkid, Fauchon),
+aucune ne dit comment dimensionner un cadeau pour une grande tablée ni comment organiser un cadeau collectif.
+Angle retenu : la méthode de calcul (personnes × moments de partage) et l’organisation du cadeau commun. Liens
+vers `difference-chocolat-noir-lait-blanc`, `vache-montbeliarde-franche-comte`, `comment-conserver-le-chocolat`.
+
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, moulage, enrobage et
+  emballage à Charquemont (Doubs), maître artisan chocolatier depuis 1999, coffrets de 6, 12, 20, 30 et leurs noms de
+  format, quatre recettes et leurs notes, adresse du destinataire saisie au paiement, préparation sous 24 à 48 h du
+  mercredi au vendredi, Colissimo avec suivi, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-30-ouvert.jpg (1086 × 1448, lu avec file), boîte ouverte sur l’herbe, cinq
+  colonnes de six vaches lait, caramel, blanc, noir, couvercle blanc à taches brun-roux.

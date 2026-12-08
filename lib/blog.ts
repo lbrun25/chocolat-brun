@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-gourmand-famille-nombreuse',
+    titre: 'Cadeau à partager pour une famille nombreuse à Noël : idées, quantités et goûts de chacun',
+    titreSeo: 'Cadeau à partager Noël en famille nombreuse : idées',
+    description:
+      'Cadeau à partager pour une famille nombreuse à Noël : sept idées pour toute la tablée, combien de chocolats prévoir, tous les goûts et le cadeau collectif.',
+    extrait:
+      'Grande boîte de chocolats, jeu pour tous les âges, album de l’année ou panier régional : les cadeaux qui se partagent entre générations, le calcul simple pour dimensionner une boîte selon la tablée, et comment organiser un cadeau collectif entre frères et sœurs.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-08',
+    image: {
+      src: '/images/comtoises/coffret-30-ouvert.jpg',
+      alt: 'Boîte de trente Belles Comtoises ouverte sur l’herbe : cinq colonnes de six petites vaches en chocolat au lait, caramel, blanc et noir, couvercle blanc à grandes taches brun-roux posé derrière',
+      width: 1086,
+      height: 1448,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau à partager Noël famille', 'cadeau famille nombreuse', 'cadeau pour toute la famille', 'combien de chocolats prévoir', 'cadeau collectif Noël'],
+    liens: ['difference-chocolat-noir-lait-blanc', 'comment-conserver-le-chocolat'],
+  },
+  {
     slug: 'cadeau-beaux-parents-noel',
     titre: 'Cadeau de Noël pour ses beaux-parents : idées qui plaisent, premier Noël et cadeaux à éviter',
     titreSeo: 'Cadeau Noël beaux-parents : idées sans faux pas',
