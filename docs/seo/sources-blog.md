@@ -435,3 +435,21 @@ vers `difference-chocolat-noir-lait-blanc`, `vache-montbeliarde-franche-comte`, 
   mercredi au vendredi, Colissimo avec suivi, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-30-ouvert.jpg (1086 × 1448, lu avec file), boîte ouverte sur l’herbe, cinq
   colonnes de six vaches lait, caramel, blanc, noir, couvercle blanc à taches brun-roux.
+
+## petit-cadeau-chocolat-table-de-noel (12/12/2026)
+
+Conseils pratiques (idées de cadeau d’assiette, marque-places, répartition d’un coffret entre convives, moment de
+dresser, erreurs à éviter) : aucun fait historique, réglementaire ni technique sourcé à citer. Recherche (WebSearch
+« petit cadeau invité table de Noël cadeau d’assiette idée », 12/12/2026) : pages classées = listes de petits
+cadeaux à budget (touteslesbox, Futura, Paris Zigzag), décoration de table, cadeaux d’invités de mariage ; aucune
+ne dit combien de pièces prévoir par convive ni comment faire d’un chocolat un marque-place. Angle retenu : le
+cadeau d’assiette offert par l’hôte (distinct de `cadeau-invite-repas-de-noel`), marque-place et répartition d’une
+seule boîte. Liens vers `cadeau-invite-repas-de-noel`, `difference-chocolat-noir-lait-blanc`,
+`comment-conserver-le-chocolat`.
+
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette, moulage, enrobage et
+  emballage à Charquemont (Doubs), maître artisan chocolatier depuis 1999, coffrets de 6, 12, 20 et leurs noms de
+  format, quatre recettes et leurs notes, paiement par carte, préparation sous 24 à 48 h du mercredi au vendredi,
+  Colissimo avec suivi, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Image de couverture : comtoises/vache-noir.jpg (900 × 746, lu avec file), vache en chocolat noir couchée sur fond
+  blanc, cornes, naseaux et taches en relief.

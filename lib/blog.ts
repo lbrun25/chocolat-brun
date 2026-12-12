@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'petit-cadeau-chocolat-table-de-noel',
+    titre: 'Petit cadeau pour chaque invité à la table de Noël : idées de cadeaux d’assiette et marque-places gourmands',
+    titreSeo: 'Cadeau d’assiette Noël : petit cadeau pour chaque invité',
+    description:
+      'Cadeau d’assiette à Noël : huit idées de petit cadeau à poser à chaque place, faire un marque-place gourmand et répartir un coffret de chocolats entre convives.',
+    extrait:
+      'Chocolat au prénom de l’invité, décoration de sapin, mot écrit ou sachet de graines : les petits cadeaux à poser à chaque couvert, comment en faire un marque-place, combien de chocolats prévoir pour la tablée et à quel moment les poser.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-12',
+    image: {
+      src: '/images/comtoises/vache-noir.jpg',
+      alt: 'Une Belle Comtoise au chocolat noir sur fond blanc : petite vache couchée, tête tournée de trois quarts, cornes, oreilles, naseaux et taches de la robe moulés en relief',
+      width: 900,
+      height: 746,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['petit cadeau invité table de Noël', 'cadeau d’assiette Noël', 'marque-place gourmand', 'cadeau pour chaque convive', 'chocolat marque-place'],
+    liens: ['cadeau-invite-repas-de-noel', 'cadeau-gourmand-famille-nombreuse'],
+  },
+  {
     slug: 'cadeau-gourmand-famille-nombreuse',
     titre: 'Cadeau à partager pour une famille nombreuse à Noël : idées, quantités et goûts de chacun',
     titreSeo: 'Cadeau à partager Noël en famille nombreuse : idées',

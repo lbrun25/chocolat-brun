@@ -28,6 +28,7 @@ import CadeauOriginalPassionneDeCampagne, { faq as faqCampagne } from './cadeau-
 import CadeauNoelDerniereMinuteChocolat, { faq as faqDerniereMinute } from './cadeau-noel-derniere-minute-chocolat'
 import CadeauBeauxParentsNoel, { faq as faqBeauxParents } from './cadeau-beaux-parents-noel'
 import CadeauGourmandFamilleNombreuse, { faq as faqFamilleNombreuse } from './cadeau-gourmand-famille-nombreuse'
+import PetitCadeauChocolatTableDeNoel, { faq as faqTableDeNoel } from './petit-cadeau-chocolat-table-de-noel'
 import CalendrierDeLAventChocolat from './calendrier-de-l-avent-chocolat'
 import OrangettesChocolatNoir from './orangettes-chocolat-noir'
 import DattesChocolateesNoel2026 from './dattes-chocolatees-noel-2026'
@@ -63,6 +64,7 @@ export const contenus: Record<string, ContenuArticle> = {
   'cadeau-noel-derniere-minute-chocolat': { Corps: CadeauNoelDerniereMinuteChocolat, faq: faqDerniereMinute },
   'cadeau-beaux-parents-noel': { Corps: CadeauBeauxParentsNoel, faq: faqBeauxParents },
   'cadeau-gourmand-famille-nombreuse': { Corps: CadeauGourmandFamilleNombreuse, faq: faqFamilleNombreuse },
+  'petit-cadeau-chocolat-table-de-noel': { Corps: PetitCadeauChocolatTableDeNoel, faq: faqTableDeNoel },
   'calendrier-de-l-avent-chocolat': { Corps: CalendrierDeLAventChocolat },
   'orangettes-chocolat-noir': { Corps: OrangettesChocolatNoir },
   'dattes-chocolatees-noel-2026': { Corps: DattesChocolateesNoel2026 },
