@@ -453,3 +453,25 @@ seule boîte. Liens vers `cadeau-invite-repas-de-noel`, `difference-chocolat-noi
   Colissimo avec suivi, France métropolitaine → lib/belles-comtoises.ts, docs/seo/faits-maison.md
 - Image de couverture : comtoises/vache-noir.jpg (900 × 746, lu avec file), vache en chocolat noir couchée sur fond
   blanc, cornes, naseaux et taches en relief.
+
+## chocolat-accueil-chambre-d-hotes (13/12/2026)
+
+Conseils pratiques pour gîtes et chambres d’hôtes (contenu du plateau d’accueil, différence d’organisation entre
+gîte et chambre d’hôtes, choix du chocolat, quantités par personne, conservation entre deux locations) : aucun fait
+historique, réglementaire ni technique sourcé à citer ; aucune définition légale de la chambre d’hôtes ou du gîte
+avancée. Recherche (WebSearch « panier d’accueil gîte chambre d’hôtes que mettre cadeau de bienvenue »,
+13/12/2026) : pages classées = listes génériques de cadeaux de bienvenue pour la location saisonnière (éditeurs de
+logiciels de gestion locative, blogs hôteliers), budgets en euros ; aucune ne distingue gîte (plateau sans
+surveillance, groupe) et chambre d’hôtes (attention servie), ni ne calcule les quantités par personne et par séjour.
+Angle retenu : le plateau qui tient seul jusqu’à l’arrivée, distinct de `chocolat-oreiller-hotel-attention-client`
+(couverture du soir). Liens vers `difference-chocolat-noir-lait-blanc`, `cadeau-gourmand-franche-comte`,
+`comment-conserver-le-chocolat`, `chocolat-oreiller-hotel-attention-client`.
+
+- Gammes pros : petits beurres et poissons en lait, noir, noir au café et blanc, orangettes (écorce d’orange
+  confite enrobée de chocolat noir), grains de café enrobés de chocolat noir en sachet de trois, emballage
+  individuel, moulage et emballage à Charquemont (Doubs), tarifs réservés aux comptes SIRET, carton de
+  `CONDITIONNEMENT` pièces (importé, non recopié) → lib/catalogue.ts, docs/seo/faits-maison.md
+- Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx (frais de port pro « en France
+  métropolitaine »)
+- Image de couverture : petits-beurres/ambiance.jpg (1400 × 417, lu avec PIL), petits beurres au lait empilés entre
+  une tasse de thé en verre et une tasse de café, sachet brun « Chocolat », grains de café, nappe beige.

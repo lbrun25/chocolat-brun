@@ -67,6 +67,27 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'chocolat-accueil-chambre-d-hotes',
+    titre: 'Cadeau de bienvenue en chambre d’hôtes et en gîte : que mettre sur le plateau d’accueil, et combien en prévoir',
+    titreSeo: 'Cadeau de bienvenue chambre d’hôtes et gîte : le guide',
+    description:
+      'Cadeau de bienvenue en chambre d’hôtes ou en gîte : que mettre sur le plateau d’accueil, quel chocolat choisir, combien en prévoir et comment le garder.',
+    extrait:
+      'Boisson chaude, eau, douceur emballée, produit de la région et mot manuscrit : le plateau d’accueil qui tient seul jusqu’à l’arrivée des voyageurs, la différence entre gîte et chambre d’hôtes, le calcul des quantités par personne et la conservation entre deux locations.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-13',
+    image: {
+      src: '/images/petits-beurres/ambiance.jpg',
+      alt: 'Petits beurres en chocolat au lait empilés entre une tasse de thé en verre et une tasse de café noir, un chocolat emballé dans un sachet brun marqué « Chocolat » et des grains de café sur une nappe beige',
+      width: 1400,
+      height: 417,
+      cadrage: 'center',
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau de bienvenue chambre d’hôtes', 'panier d’accueil gîte', 'attention d’accueil gîte', 'plateau d’accueil hébergement', 'chocolat d’accueil gîte'],
+    liens: ['chocolat-oreiller-hotel-attention-client', 'comment-conserver-le-chocolat'],
+  },
+  {
     slug: 'petit-cadeau-chocolat-table-de-noel',
     titre: 'Petit cadeau pour chaque invité à la table de Noël : idées de cadeaux d’assiette et marque-places gourmands',
     titreSeo: 'Cadeau d’assiette Noël : petit cadeau pour chaque invité',
