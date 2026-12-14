@@ -67,6 +67,27 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'chocolat-salon-de-the-accompagnement',
+    titre: 'Que servir avec le thé dans un salon de thé ? Quel chocolat pour quel thé, présentation et quantités',
+    titreSeo: 'Que servir avec le thé au salon de thé ? Les accords',
+    description:
+      'Que servir avec le thé dans un salon de thé : quelle douceur offrir, quel chocolat pour quel thé, comment la présenter près de la théière et combien en prévoir.',
+    extrait:
+      'Douceur offerte, formule ou pâtisserie à la part : ce qu’on sert avec une théière, les accords entre familles de thé (noir, Earl Grey, vert, fumé, infusions) et chocolats, la présentation loin de la chaleur et le calcul des quantités par théière.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-14',
+    image: {
+      src: '/images/orangettes/orangette-the.webp',
+      alt: 'Tasse en verre gravée « Feuille de Thé » remplie de thé ambré, avec devant elle une orangette enrobée de chocolat noir dans son sachet transparent',
+      width: 1535,
+      height: 1024,
+      cadrage: 'center',
+    },
+    tempsLectureMin: 6,
+    motsCles: ['que servir avec le thé', 'salon de thé douceur', 'accord thé chocolat', 'chocolat avec le thé', 'orangette thé'],
+    liens: ['que-servir-avec-le-cafe-restaurant', 'comment-conserver-le-chocolat'],
+  },
+  {
     slug: 'chocolat-accueil-chambre-d-hotes',
     titre: 'Cadeau de bienvenue en chambre d’hôtes et en gîte : que mettre sur le plateau d’accueil, et combien en prévoir',
     titreSeo: 'Cadeau de bienvenue chambre d’hôtes et gîte : le guide',

@@ -475,3 +475,24 @@ Angle retenu : le plateau qui tient seul jusqu’à l’arrivée, distinct de `c
   métropolitaine »)
 - Image de couverture : petits-beurres/ambiance.jpg (1400 × 417, lu avec PIL), petits beurres au lait empilés entre
   une tasse de thé en verre et une tasse de café, sachet brun « Chocolat », grains de café, nappe beige.
+
+## chocolat-salon-de-the-accompagnement (14/12/2026)
+
+Conseils pratiques pour salons de thé (douceur offerte, formule, pâtisserie à la part ; accords familles de thé et
+chocolats ; présentation près de la théière ; quantités par théière ; conservation) : aucun fait historique,
+réglementaire ni technique sourcé à citer ; les accords sont présentés comme des repères de service, sans
+allégation. Recherche (WebSearch « que servir avec le thé salon de thé accompagnement douceur », 14/12/2026) :
+pages classées = articles de presse gastronomique sur les accords thé et pâtisserie, pages de marques de thé,
+guides d’adresses de tea time ; aucune ne s’adresse au gérant d’un salon de thé (douceur offerte avec chaque
+théière, présentation loin de la chaleur, quantités). Angle retenu : la douceur servie avec la théière, accordée à
+la famille du thé ; distinct de `que-servir-avec-le-cafe-restaurant` (comparatif côté café) et du « thé gourmand »
+de `mignardises-cafe-gourmand-restaurant`. Liens vers `difference-chocolat-noir-lait-blanc`,
+`comment-conserver-le-chocolat`, `que-servir-avec-le-cafe-restaurant`.
+
+- Orangette : « Écorce d’orange confite et cacao intense », enrobée de chocolat noir, emballée individuellement ;
+  petits beurres et poissons en lait, noir, noir au café et blanc ; carton de `CONDITIONNEMENT` pièces (importé,
+  non recopié ; les grains de café, conditionnés autrement, sont exclus de la phrase) ; tarifs réservés aux comptes
+  SIRET ; atelier de Charquemont (Doubs) → lib/catalogue.ts, docs/seo/faits-maison.md
+- Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
+- Image de couverture : orangettes/orangette-the.webp (1535 × 1024, lu avec PIL), tasse en verre gravée « Feuille
+  de Thé » remplie de thé ambré, orangette au chocolat noir dans son sachet transparent devant.
