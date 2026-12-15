@@ -496,3 +496,32 @@ de `mignardises-cafe-gourmand-restaurant`. Liens vers `difference-chocolat-noir-
 - Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
 - Image de couverture : orangettes/orangette-the.webp (1535 × 1024, lu avec PIL), tasse en verre gravée « Feuille
   de Thé » remplie de thé ambré, orangette au chocolat noir dans son sachet transparent devant.
+
+## mignardise-traiteur-buffet-chocolat (15/12/2026)
+
+Conseils pratiques pour traiteurs (places du chocolat dans une réception : plateau de mignardises, poste café en
+libre-service, attention de départ ; quantités ; tenue sur un buffet ; présentation) : aucun fait historique,
+réglementaire ni technique sourcé à citer. Les quantités par personne sont présentées comme des usages de la
+profession, « pas une norme ». Recherches (WebSearch « mignardises chocolat traiteur buffet cocktail combien par
+personne » et « traiteur buffet cocktail chocolats emballés individuellement café de fin de buffet », 15/12/2026) :
+pages classées = cartes et brochures commerciales de traiteurs (PDF), un guide de salles de réception sur les
+quantités pour un mariage ; aucune ne s’adresse au traiteur qui compose son sucré et son poste café. Repères
+relevés dans ces cartes (usages, non normatifs) : environ 3 pièces sucrées par personne après un repas ou un buffet,
+4 à 6 pour un vin d’honneur, raisonnement en pièces par heure pour un cocktail dînatoire, « poste café et petits
+chocolats sur buffet en libre-service » proposé en option.
+- https://www.abcsalles.com/guide/mariage/quantite-mignardises-prevoir-mariage (15/12/2026)
+- https://cdn.website.dish.co/media/72/dd/3202653/AUX-BONS-COUPS-DE-FOURCHETTE-LES-BUFFETS-FROIDS.pdf (15/12/2026)
+- https://cdn.website.dish.co/media/9e/6c/3246884/AUX-BONS-COUPS-DE-FOURCHETTE-LES-COCKTAIL-DINATOIRES.pdf (15/12/2026)
+- https://cdn.website.dish.co/media/31/5e/700709/Jean-Cuistot-Traiteur-menu-cocktail-1-plat-n1-2018.pdf (15/12/2026)
+Angle retenu : le chocolat dans une réception traiteur ; distinct de `mignardises-cafe-gourmand-restaurant`
+(assiette de café gourmand au restaurant), `menu-de-fetes-restaurant-attention-clients` (réveillons) et
+`que-servir-avec-le-cafe-restaurant` (comparatif restaurant). Le séminaire est laissé au sujet M12. Liens vers
+`mignardises-cafe-gourmand-restaurant`, `menu-de-fetes-restaurant-attention-clients`, `comment-conserver-le-chocolat`.
+
+- Poissons, petits beurres en lait, noir, noir au café et blanc ; orangette enrobée de chocolat noir ; grains de
+  café enrobés de chocolat noir en sachet de 3 grains ; tous emballés individuellement ; carton de `CONDITIONNEMENT`
+  pièces (importé, non recopié ; les grains, conditionnés autrement, sont exclus de la phrase) ; tarifs réservés aux
+  comptes SIRET ; atelier de Charquemont (Doubs) → lib/catalogue.ts, docs/seo/faits-maison.md
+- Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
+- Image de couverture : orangettes/orangette-hero.jpg (766 × 1081, lu dans l’en-tête JPEG), deux orangettes au
+  chocolat noir, l’une dans son sachet transparent, quartiers d’orange et éclats de chocolat sur bois.

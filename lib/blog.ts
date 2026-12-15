@@ -67,6 +67,27 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'mignardise-traiteur-buffet-chocolat',
+    titre: 'Mignardises chocolat pour buffet et cocktail traiteur : où les placer, combien en prévoir, comment les servir',
+    titreSeo: 'Mignardises chocolat traiteur : buffet et cocktail',
+    description:
+      'Mignardises chocolat pour traiteur : où placer le chocolat d’un buffet ou d’un cocktail, combien de pièces prévoir par personne et comment le faire tenir.',
+    extrait:
+      'Plateau de mignardises, poste café en libre-service, attention de départ : la place du chocolat dans une réception traiteur, les repères de quantités par personne, la tenue sur un buffet qui dure et la présentation du poste café.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-15',
+    image: {
+      src: '/images/orangettes/orangette-hero.jpg',
+      alt: 'Deux orangettes enrobées de chocolat noir, l’une dans son sachet transparent, l’autre debout à côté, avec des quartiers d’orange et des éclats de chocolat sur une table en bois',
+      width: 766,
+      height: 1081,
+      cadrage: 'center',
+    },
+    tempsLectureMin: 6,
+    motsCles: ['mignardises chocolat traiteur', 'buffet cocktail chocolat', 'mignardises par personne', 'poste café traiteur', 'chocolat emballé buffet'],
+    liens: ['mignardises-cafe-gourmand-restaurant', 'menu-de-fetes-restaurant-attention-clients'],
+  },
+  {
     slug: 'chocolat-salon-de-the-accompagnement',
     titre: 'Que servir avec le thé dans un salon de thé ? Quel chocolat pour quel thé, présentation et quantités',
     titreSeo: 'Que servir avec le thé au salon de thé ? Les accords',
