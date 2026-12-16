@@ -39,6 +39,36 @@ lignes dont la saison est fermée sont sautées. Ordre = priorité.
 | M25 | `cadeau-fete-des-peres-gourmand` | cadeau fête des pères gourmand | Conseils | mai–juin | Top d’idées gourmandes pour un père. | à écrire |
 | M26 | `chocolat-terrasse-ete-restaurant` | chocolat l’été en terrasse restaurant | Professionnels | avr.–juin | Servir un chocolat avec le café quand il fait chaud : stockage, quantités sorties, alternatives. | à écrire |
 
+## Vague 4 (créée le 16/12/2026, à prendre après la vague 3)
+
+Composée parce qu’il restait moins de 10 sujets `à écrire` de saison ouverte (charte §2.2, point 5). Même but
+que la vague 3 : VENDRE, sujets écrivables sans source officielle. Chaque article cadeau traite vraiment de son
+destinataire ou de son occasion (charte §2.6, pages satellites). Ordre = priorité, saisons fermées sautées.
+
+| # | Slug visé | Requête | Rubrique | Saison | Angle et produit | Statut |
+|---|-----------|---------|----------|--------|------------------|--------|
+| Q1 | `cadeau-chalet-vacances-ski-entre-amis` | que apporter au chalet, cadeau vacances au ski entre amis | Conseils | déc.–mars | Ce qu’on apporte pour une semaine en location partagée : à partager au goûter, au retour des pistes, pour l’hôte qui prête le chalet. Boîte de 20 ou 30. | à écrire |
+| Q2 | `idee-cadeau-pour-quelqu-un-qui-a-tout` | idée cadeau pour quelqu’un qui a tout | Conseils | — | Le consommable, l’expérience, le local, le partagé : top d’idées qui ne s’ajoutent pas au placard. Belles Comtoises livrées chez la personne. | à écrire |
+| Q3 | `chocolat-offert-clients-commerce` | offrir un chocolat aux clients d’un commerce, attention client boutique | Professionnels | — | Coiffeurs, garages, agences, pharmacies non (santé) : où le poser, à quel moment, comment l’offrir sans encombrer le comptoir. Poissons et petits beurres emballés. | à écrire |
+| Q4 | `attention-accueil-reception-hotel` | attention d’accueil réception hôtel, bonbonnière comptoir | Professionnels | — | Le comptoir de réception et le hall : bonbonnière, remise à l’arrivée, au check-out ; ce qui tient à température ambiante. Distinct de l’oreiller et des chambres d’hôtes. | à écrire |
+| Q5 | `cadeau-cremaillere-original` | cadeau crémaillère original | Conseils | — | Usages de la crémaillère, ce qui manque dans un logement neuf, le cadeau qui se partage le soir même. Boîte de 12. | à écrire |
+| Q6 | `cadeau-visite-naissance-gourmand` | que apporter pour une visite de naissance, cadeau pour les parents | Conseils | — | Le cadeau pour les parents plutôt que pour le bébé, à partager avec les visiteurs ; aucune allégation santé ni allaitement. Boîte de 12 ou 20. | à écrire |
+| Q7 | `pot-de-depart-collegue-idees` | pot de départ collègue, que servir et que offrir | Conseils | — | Organiser le pot (sucré, salé, quantités) et le cadeau collectif. Boîte de 30. Distinct du Secret Santa et de M15. | à écrire |
+| Q8 | `cadeau-invite-week-end-chez-des-amis` | cadeau quand on est invité pour un week-end | Conseils | — | Savoir-vivre de l’invité qui dort sur place : ce qu’on apporte en arrivant, ce qu’on laisse en partant. Distinct de `cadeau-invite-repas-de-noel`. | à écrire |
+| Q9 | `remercier-equipe-soignante-cadeau` | cadeau pour remercier une équipe soignante, infirmières | Conseils | — | Un cadeau pour une équipe qui tourne en horaires décalés : à partager en salle de pause, emballé, qui ne demande rien. Aucune allégation santé, rien sur les règles de la fonction publique sans source. Boîte de 30. | à écrire |
+| Q10 | `quel-chocolat-offrir-a-un-enfant` | quel chocolat offrir à un enfant | Conseils | — | Goûts (lait, blanc, caramel), formes qui amusent, quantité ; allergènes : renvoi à l’étiquette, rien d’autre. Belles Comtoises. | à écrire |
+| Q11 | `attention-enfants-fin-de-repas-restaurant` | que donner aux enfants à la fin du repas au restaurant | Professionnels | — | Le petit geste pour les enfants quand les parents prennent le café ; accord des parents, présentation. Poissons en chocolat au lait. | à écrire |
+| Q12 | `accord-chocolat-vin-quel-vin` | quel vin avec le chocolat | Conseils | — | Repères d’accords par recette (lait, noir, blanc, caramel), ce qui ne marche pas ; aucune incitation, rien sur la santé. Belles Comtoises. | à écrire |
+| Q13 | `chocolat-moule-ou-enrobe-difference` | différence chocolat moulé et enrobé | Conseils | — | Deux techniques d’atelier, ce qu’elles changent en bouche, comment les reconnaître ; faits maison (moulage, enrobage à Charquemont). Ne pas refaire `du-cacao-au-chocolat-etapes-fabrication`. | à écrire |
+| Q14 | `cadeau-amateur-de-fromage-comte` | cadeau pour un amateur de fromage, fan de comté | Terroir | — | Planche, couteau, visite de fromagerie, abonnement, et le clin d’œil à la montbéliarde. Distinct de `cadeau-gourmand-franche-comte` (destinataire, pas région). | à écrire |
+| Q15 | `cadeau-bienvenue-nouveaux-voisins` | cadeau de bienvenue nouveaux voisins | Conseils | — | Accueillir des voisins qui emménagent : quand passer, quoi apporter, ce qui ne met pas mal à l’aise. Réglette de 6. Distinct de M13 (remercier). | à écrire |
+| Q16 | `cadeau-invites-mariage-chocolat` | cadeau invités mariage original, alternative aux dragées | Conseils | janv.–sept. | Le cadeau d’invité : contenant, quantité, présentation à table, alternatives aux dragées. Réglette de 6. Distinct de M19 (pros). | à écrire |
+| Q17 | `cadeau-remerciement-temoins-mariage` | cadeau pour remercier les témoins de mariage | Conseils | mars–sept. | Quand l’offrir, cadeau personnel ou commun, idées. Boîte de 12. | à écrire |
+| Q18 | `idee-cadeau-paques-adulte-chocolat` | idée cadeau Pâques adulte, original | Conseils | fév.–avr. | Pâques pour les grands : au-delà des œufs, cadeau à envoyer, chasse pour adultes. Ne pas refaire le sujet 16 (traditions). | à écrire |
+| Q19 | `fete-des-voisins-que-apporter` | fête des voisins que apporter | Conseils | avr.–mai | Ce qu’on apporte à une fête de rue ou d’immeuble, sucré qui tient dehors, quantités. Boîte de 30. | à écrire |
+| Q20 | `cadeau-fin-d-annee-scolaire-maitresse` | cadeau fin d’année maîtresse juin | Conseils | mai–juil. | Cadeau de juin, collectif ou non, avec la chaleur de l’été en tête. Distinct de N3 (Noël) : relire N3. | à écrire |
+| Q21 | `colis-noel-cse-chocolat` | colis de Noël CSE, cadeau salariés Noël | Professionnels | sept.–nov. | Pour les CSE : composer le colis, commander tôt, livrer sur site ; Belles Comtoises (produit `belles-comtoises`). Distinct de `cadeau-clients-fin-d-annee-chocolat-entreprise`. | à écrire |
+
 ## Vague Noël 2026 (créée le 18/11/2026, PRIORITAIRE jusqu’au 20/12)
 
 Idées cadeaux, à la demande de Lucien : un article par jour, chacun mène au produit indiqué (charte §2.5,
