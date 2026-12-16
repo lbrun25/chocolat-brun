@@ -525,3 +525,20 @@ Angle retenu : le chocolat dans une réception traiteur ; distinct de `mignardis
 - Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
 - Image de couverture : orangettes/orangette-hero.jpg (766 × 1081, lu dans l’en-tête JPEG), deux orangettes au
   chocolat noir, l’une dans son sachet transparent, quartiers d’orange et éclats de chocolat sur bois.
+
+## chocolat-fin-de-repas-restaurant-addition (16/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. L’étude américaine
+souvent citée sur le bonbon et le pourboire n’a pas été reprise (pas de source primaire consultée).
+Recherche (WebSearch, 16/12/2026) : « petite attention avec l’addition restaurant chocolat porte-addition »,
+« bonbon offert avec l’addition restaurant pourquoi » — peu de pages françaises répondent ; elles parlent du
+pourboire ou du paiement au comptoir, pas du geste ni de sa mise en œuvre. Angle retenu : le moment de
+l’addition (table, comptoir, terminal à table), distinct de `que-servir-avec-le-cafe-restaurant` (soucoupe du
+café), `menu-de-fetes-restaurant-attention-clients` (réveillons) et `chocolat-cafe-restaurant-hotel`.
+
+- Poissons et petits beurres en lait, noir, noir au café et blanc ; orangette enrobée de chocolat noir ; grains de
+  café enrobés de chocolat noir en sachet de 3 grains ; tous emballés individuellement ; tarifs réservés aux
+  comptes SIRET ; moulage et emballage à Charquemont (Doubs) → lib/catalogue.ts, docs/seo/faits-maison.md
+- Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
+- Image de couverture : petits-beurres/presentation.jpg (1400 × 1979, lu avec PIL), affiche de la maison : grand
+  petit beurre au lait, sachet individuel brun « Chocolat », quatre recettes en bas.

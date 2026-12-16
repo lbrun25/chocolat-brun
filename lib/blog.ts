@@ -67,6 +67,27 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'chocolat-fin-de-repas-restaurant-addition',
+    titre: 'Petite attention avec l’addition au restaurant : que glisser dans le porte-addition, quand et pour qui',
+    titreSeo: 'Petite attention avec l’addition au restaurant',
+    description:
+      'Petite attention avec l’addition au restaurant : quel chocolat glisser dans le porte-addition, à quel moment le remettre, combien en prévoir par table.',
+    extrait:
+      'Le dernier contact avec le client, c’est la note. Que poser avec l’addition, quel chocolat choisir pour ce moment, quand le remettre selon la façon dont on paie, combien en prévoir par table, et comment l’équipe l’intègre au service sans ralentir l’encaissement.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-16',
+    image: {
+      src: '/images/petits-beurres/presentation.jpg',
+      alt: 'Un petit beurre en chocolat au lait posé à côté de son sachet individuel brun marqué « Chocolat », sur une affiche de la maison Cédric Brun',
+      width: 1400,
+      height: 1979,
+      cadrage: 'center',
+    },
+    tempsLectureMin: 6,
+    motsCles: ['attention addition restaurant', 'chocolat avec l’addition', 'porte-addition chocolat', 'douceur fin de repas restaurant', 'chocolat emballé restaurant'],
+    liens: ['que-servir-avec-le-cafe-restaurant', 'chocolat-cafe-restaurant-hotel'],
+  },
+  {
     slug: 'mignardise-traiteur-buffet-chocolat',
     titre: 'Mignardises chocolat pour buffet et cocktail traiteur : où les placer, combien en prévoir, comment les servir',
     titreSeo: 'Mignardises chocolat traiteur : buffet et cocktail',
