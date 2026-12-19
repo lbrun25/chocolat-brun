@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-seminaire-entreprise-gourmand',
+    titre: 'Cadeau gourmand pour un séminaire ou un salon : quoi distribuer, où le placer et combien en prévoir',
+    titreSeo: 'Cadeau séminaire entreprise : les goodies gourmands',
+    description:
+      'Cadeau de séminaire d’entreprise ou goodies de salon : quelle douceur distribuer, à quel moment de l’événement, combien en prévoir et comment la conserver.',
+    extrait:
+      'Accueil du matin, kit du participant, pauses, stand de salon : où glisser une douceur emballée pendant un événement d’entreprise, les repères de quantités par participant, le choix entre objet publicitaire et goodies gourmand, et la logistique jusqu’au jour J.',
+    categorie: 'Professionnels',
+    datePublication: '2026-12-19',
+    image: {
+      src: '/images/galerie/poissons-emballes-carton.jpg',
+      alt: 'Carton ouvert rempli de petits poissons en chocolat au lait, chacun dans son sachet transparent individuel',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau séminaire entreprise', 'goodies gourmands', 'goodies salon professionnel', 'chocolat événement entreprise', 'kit participant séminaire'],
+    liens: ['cadeau-clients-fin-d-annee-chocolat-entreprise', 'mignardise-traiteur-buffet-chocolat'],
+  },
+  {
     slug: 'chocolat-fin-de-repas-restaurant-addition',
     titre: 'Petite attention avec l’addition au restaurant : que glisser dans le porte-addition, quand et pour qui',
     titreSeo: 'Petite attention avec l’addition au restaurant',

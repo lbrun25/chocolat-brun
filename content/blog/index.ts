@@ -36,6 +36,7 @@ import CalendrierDeLAventChocolat from './calendrier-de-l-avent-chocolat'
 import OrangettesChocolatNoir from './orangettes-chocolat-noir'
 import DattesChocolateesNoel2026 from './dattes-chocolatees-noel-2026'
 import ChocolatFinDeRepasRestaurantAddition, { faq as faqAddition } from './chocolat-fin-de-repas-restaurant-addition'
+import CadeauSeminaireEntrepriseGourmand, { faq as faqSeminaire } from './cadeau-seminaire-entreprise-gourmand'
 
 /** Corps des articles, par slug (voir lib/blog.ts pour les métadonnées). Usage serveur uniquement. */
 export const contenus: Record<string, ContenuArticle> = {
@@ -73,6 +74,7 @@ export const contenus: Record<string, ContenuArticle> = {
   'chocolat-salon-de-the-accompagnement': { Corps: ChocolatSalonDeTheAccompagnement, faq: faqSalonDeThe },
   'mignardise-traiteur-buffet-chocolat': { Corps: MignardiseTraiteurBuffetChocolat, faq: faqTraiteurBuffet },
   'chocolat-fin-de-repas-restaurant-addition': { Corps: ChocolatFinDeRepasRestaurantAddition, faq: faqAddition },
+  'cadeau-seminaire-entreprise-gourmand': { Corps: CadeauSeminaireEntrepriseGourmand, faq: faqSeminaire },
   'calendrier-de-l-avent-chocolat': { Corps: CalendrierDeLAventChocolat },
   'orangettes-chocolat-noir': { Corps: OrangettesChocolatNoir },
   'dattes-chocolatees-noel-2026': { Corps: DattesChocolateesNoel2026 },

@@ -542,3 +542,27 @@ café), `menu-de-fetes-restaurant-attention-clients` (réveillons) et `chocolat-
 - Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
 - Image de couverture : petits-beurres/presentation.jpg (1400 × 1979, lu avec PIL), affiche de la maison : grand
   petit beurre au lait, sachet individuel brun « Chocolat », quatre recettes en bas.
+
+## cadeau-seminaire-entreprise-gourmand (19/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Rien sur la fiscalité
+des cadeaux d’affaires ni sur les règles internes des entreprises (non sourcé).
+Recherche (WebSearch, 19/12/2026) : « cadeau séminaire entreprise goodies gourmands événement », « quoi offrir aux
+visiteurs stand salon professionnel gourmandise » — les pages classées sont des catalogues d’objets publicitaires
+ou de coffrets, et des conseils de stand généraux (en-cas, échantillons) ; aucune ne dit où placer la douceur dans
+le déroulé d’un séminaire, combien en prévoir ni comment la garder sur un stand. Angle retenu : distribution
+pendant l’événement (accueil, kit, pauses, résidentiel, départ, stand), distinct de
+`cadeau-clients-fin-d-annee-chocolat-entreprise` (cadeaux de fin d’année envoyés aux clients) et de
+`mignardise-traiteur-buffet-chocolat` (buffet traiteur).
+
+- Poissons et petits beurres en lait, noir, noir au café et blanc ; orangette enrobée de chocolat noir ; grains de
+  café enrobés de chocolat noir en sachet de 3 grains ; tous emballés individuellement ; carton de `CONDITIONNEMENT`
+  pièces (importé, non recopié ; `CONDITIONNEMENT / 2` participants calculé) ; tarifs réservés aux comptes SIRET ;
+  moulage, enrobage et emballage à Charquemont (Doubs) → lib/catalogue.ts, docs/seo/faits-maison.md
+- Comptes pros ouverts aux entreprises et à l’événementiel (« Entreprise · Comité d’entreprise », « Traiteur ·
+  Événementiel ») → `TYPES_ETABLISSEMENT` de lib/catalogue.ts
+- Livraison pro en France métropolitaine → app/(site)/livraison/page.tsx
+- Belles Comtoises : vaches montbéliardes en chocolat praliné noisette, réglette de 6 et boîte de 30 →
+  lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Image de couverture et figure : galerie/poissons-emballes-carton.jpg (1200 × 1600 après rotation EXIF, lu avec
+  PIL), carton ouvert de petits poissons au lait en sachets transparents individuels.
