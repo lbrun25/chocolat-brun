@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-remerciement-gourmand',
+    titre: 'Cadeau de remerciement original : quoi offrir à un voisin ou un proche qui vous a rendu service',
+    titreSeo: 'Cadeau de remerciement original : idées gourmandes',
+    description:
+      'Cadeau de remerciement original pour un voisin ou un proche qui vous a rendu service : quoi offrir selon le service, quand le remettre et que dire.',
+    extrait:
+      'Plantes arrosées, cartons portés, chat gardé, nuit d’hébergement : quel cadeau offrir pour dire merci sans mettre l’autre mal à l’aise, comment le proportionner au service rendu, quand le remettre et quoi écrire sur le petit mot qui l’accompagne.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-20',
+    image: {
+      src: '/images/comtoises/coffret-6-ferme.jpg',
+      alt: 'Réglette de six Belles Comtoises fermée sur l’herbe : étui blanc à grandes taches brunes, noué d’un lien de raphia avec une étiquette à tête de vache',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau de remerciement original', 'cadeau remerciement voisin', 'remercier un service rendu', 'petit cadeau pour dire merci', 'cadeau gourmand remerciement'],
+    liens: ['cadeau-invite-repas-de-noel', 'chocolats-insolites-idees'],
+  },
+  {
     slug: 'cadeau-seminaire-entreprise-gourmand',
     titre: 'Cadeau gourmand pour un séminaire ou un salon : quoi distribuer, où le placer et combien en prévoir',
     titreSeo: 'Cadeau séminaire entreprise : les goodies gourmands',

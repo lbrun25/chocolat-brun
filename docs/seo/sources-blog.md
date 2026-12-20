@@ -566,3 +566,23 @@ pendant l’événement (accueil, kit, pauses, résidentiel, départ, stand), di
   lib/belles-comtoises.ts, docs/seo/faits-maison.md
 - Image de couverture et figure : galerie/poissons-emballes-carton.jpg (1200 × 1600 après rotation EXIF, lu avec
   PIL), carton ouvert de petits poissons au lait en sachets transparents individuels.
+
+## cadeau-remerciement-gourmand (20/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de savoir-vivre et de conseils pratiques.
+Rien sur la fiscalité, les règles de cadeaux aux agents publics ni sur les tarifs (non sourcé, hors sujet).
+Recherche (WebSearch, 20/12/2026) : « cadeau de remerciement original voisin service rendu », « comment remercier
+quelqu’un qui vous a rendu service petit cadeau » — les pages classées sont des listes d’objets génériques
+(meilleurtest.fr, moo.com), un article Slate sur l’inconnu qui rend service et des fils de forum (info.fr) ; aucune
+ne classe le cadeau selon le service rendu (coup de main, garde, déménagement, hébergement) ni ne distingue le
+remerciement d’hôte du remerciement de service. Angle retenu : proportionner au service, remettre vite, mot précis.
+Point repris des pages consultées comme simple conseil, sans chiffre : tout le monde ne boit pas d’alcool.
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun, maître artisan chocolatier →
+  docs/seo/faits-maison.md
+- Paiement par carte, livraison en France métropolitaine en Colissimo avec suivi, colis préparés du mercredi au
+  vendredi, adresse et nom du destinataire saisis à la commande → docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-6-ferme.jpg (1200 × 1600, lu avec PIL), réglette fermée nouée de raphia ;
+  figure : comtoises/coffret-6-ouvert.jpg (1200 × 1600), réglette ouverte, six vaches des quatre recettes.
