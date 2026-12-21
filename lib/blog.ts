@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-anniversaire-gourmand-original',
+    titre: 'Cadeau d’anniversaire gourmand original : quoi offrir selon la personne, en groupe ou à distance',
+    titreSeo: 'Cadeau anniversaire gourmand original : nos idées',
+    description:
+      'Cadeau d’anniversaire gourmand original : quoi offrir selon les goûts de la personne, pour une fête en groupe ou à distance, et comment le faire livrer à temps.',
+    extrait:
+      'Fou de chocolat, amateur de salé, curieux ou nostalgique de sa région : les idées de cadeaux d’anniversaire gourmands selon la personne, les façons de les rendre originaux, le cadeau à partager au bureau ou en famille, et la livraison le bon jour quand on fête à distance.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-21',
+    image: {
+      src: '/images/comtoises/coffret-20-ouvert-3.jpg',
+      alt: 'Boîte de vingt Belles Comtoises ouverte sur l’herbe : quatre rangées de petites vaches couchées en chocolat, du brun foncé au caramel, au blanc et au noir',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau anniversaire gourmand original', 'idée cadeau anniversaire gourmand', 'cadeau anniversaire chocolat', 'cadeau anniversaire à distance', 'cadeau anniversaire collègue gourmand'],
+    liens: ['chocolats-insolites-idees', 'envoyer-des-chocolats-par-la-poste'],
+  },
+  {
     slug: 'cadeau-remerciement-gourmand',
     titre: 'Cadeau de remerciement original : quoi offrir à un voisin ou un proche qui vous a rendu service',
     titreSeo: 'Cadeau de remerciement original : idées gourmandes',

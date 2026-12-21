@@ -586,3 +586,21 @@ Point repris des pages consultées comme simple conseil, sans chiffre : tout le 
   vendredi, adresse et nom du destinataire saisis à la commande → docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-6-ferme.jpg (1200 × 1600, lu avec PIL), réglette fermée nouée de raphia ;
   figure : comtoises/coffret-6-ouvert.jpg (1200 × 1600), réglette ouverte, six vaches des quatre recettes.
+
+## cadeau-anniversaire-gourmand-original (21/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Rien sur les prix,
+la santé ni les allergènes (renvoi à l’étiquette pour les régimes particuliers).
+Recherche (WebSearch, 21/12/2026) : « cadeau anniversaire gourmand original idées », « idée cadeau anniversaire
+gourmand à faire livrer » — les pages classées sont des listes de coffrets marchands et de box (sites de grandes
+maisons, blogs de box, comparateurs, coffrets d’expériences) ; aucune ne part du profil de la personne, ni ne traite
+la fête en groupe (bureau, famille) ou la livraison à distance le bon jour. Angle retenu : choisir selon la personne,
+créer le lien qui rend le cadeau original, partager, livrer à temps.
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Paiement par carte, nom et adresse du destinataire saisis au paiement, Colissimo avec suivi, France
+  métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-20-ouvert-3.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte sur
+  l’herbe ; figure : comtoises/vache-caramel.jpg (900 × 769), vache caramel seule.
