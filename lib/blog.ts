@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-depart-retraite-agriculteur',
+    titre: 'Cadeau de départ à la retraite pour un agriculteur : souvenirs de ferme, cadeau collectif et temps libre',
+    titreSeo: 'Cadeau départ retraite agriculteur : nos idées',
+    description:
+      'Cadeau de départ à la retraite d’un agriculteur ou d’un éleveur : garder une trace de la ferme et du troupeau, faire un cadeau collectif, offrir le temps libre.',
+    extrait:
+      'Livre photo de la ferme, portrait du troupeau, cloche gravée, voyage jamais fait : quel cadeau offrir à un agriculteur ou un éleveur qui part à la retraite, comment marquer la transmission sans tristesse, qui offre quoi et quels cadeaux éviter.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-22',
+    image: {
+      src: '/images/comtoises/coffret-carre-ferme.jpg',
+      alt: 'Coffret de Belles Comtoises fermé sur l’herbe : boîte blanche à grandes taches brunes de robe montbéliarde, nouée d’un lien de raphia avec une étiquette à tête de vache',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau départ retraite agriculteur', 'cadeau retraite éleveur', 'cadeau retraite agricole', 'cadeau collectif retraite agriculteur', 'souvenir de ferme cadeau'],
+    liens: ['idee-cadeau-agriculteur-eleveur', 'vache-montbeliarde-franche-comte'],
+  },
+  {
     slug: 'cadeau-anniversaire-gourmand-original',
     titre: 'Cadeau d’anniversaire gourmand original : quoi offrir selon la personne, en groupe ou à distance',
     titreSeo: 'Cadeau anniversaire gourmand original : nos idées',

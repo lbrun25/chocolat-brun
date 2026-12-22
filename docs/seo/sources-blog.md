@@ -604,3 +604,22 @@ créer le lien qui rend le cadeau original, partager, livrer à temps.
   métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-20-ouvert-3.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte sur
   l’herbe ; figure : comtoises/vache-caramel.jpg (900 × 769), vache caramel seule.
+
+## cadeau-depart-retraite-agriculteur (22/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Rien sur les règles de
+la retraite agricole ni de la transmission d’exploitation (aucune source primaire consultée, donc rien affirmé).
+Rien sur les prix, la santé ni les allergènes (renvoi à l’étiquette pour les régimes particuliers).
+Recherche (WebSearch, 22/12/2026) : « cadeau départ à la retraite agriculteur éleveur idées » — les pages classées
+sont des listes génériques de cadeaux de retraite (box, coffrets d’expériences, comparateurs) et des articles de
+presse agricole sur la transmission, sans idée de cadeau ; aucune ne traite la fin du troupeau, la transmission ni
+les cercles qui offrent (famille, voisins, groupement). Angle retenu : souvenir de ferme, ton du départ, cadeau
+collectif, temps libre retrouvé. Distinct de `idee-cadeau-agriculteur-eleveur` (éleveur en activité).
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Paiement par carte, nom et adresse du destinataire saisis au paiement, Colissimo avec suivi, France
+  métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-carre-ferme.jpg (1200 × 1600, lu avec PIL), coffret fermé noué de
+  raphia sur l’herbe ; figure : comtoises/vache-blanc.jpg (900 × 773), vache au chocolat blanc seule.
