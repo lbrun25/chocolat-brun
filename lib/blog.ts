@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'souvenir-gourmand-franche-comte',
+    titre: 'Souvenir à rapporter de Franche-Comté : quoi choisir, comment le transporter et quoi se faire livrer',
+    titreSeo: 'Souvenir de Franche-Comté : quoi rapporter',
+    description:
+      'Quel souvenir rapporter de Franche-Comté ? Comté sous vide, salaisons, bouteilles, chocolats : ce qui voyage bien en voiture ou en avion, et quoi faire livrer.',
+    extrait:
+      'Comté découpé sous vide, saucisse de Morteau, bouteilles du massif, vaches en chocolat : les souvenirs gourmands du Haut-Doubs classés selon leur facilité de transport, nos conseils pour la voiture et l’avion, et ce qu’il vaut mieux se faire livrer une fois rentré.',
+    categorie: 'Terroir',
+    datePublication: '2026-12-23',
+    image: {
+      src: '/images/comtoises/coffret-6-ferme.jpg',
+      alt: 'Réglette de Belles Comtoises fermée posée sur l’herbe : boîte longue blanche à grandes taches brunes, nouée de raphia, avec une étiquette à tête de vache',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['souvenir Franche-Comté', 'que rapporter de Franche-Comté', 'souvenir Haut-Doubs', 'souvenir gourmand Doubs', 'transporter du comté'],
+    liens: ['cadeau-gourmand-franche-comte', 'envoyer-des-chocolats-par-la-poste'],
+  },
+  {
     slug: 'cadeau-depart-retraite-agriculteur',
     titre: 'Cadeau de départ à la retraite pour un agriculteur : souvenirs de ferme, cadeau collectif et temps libre',
     titreSeo: 'Cadeau départ retraite agriculteur : nos idées',

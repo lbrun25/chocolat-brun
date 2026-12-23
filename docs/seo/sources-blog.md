@@ -623,3 +623,23 @@ collectif, temps libre retrouvé. Distinct de `idee-cadeau-agriculteur-eleveur` 
   métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-carre-ferme.jpg (1200 × 1600, lu avec PIL), coffret fermé noué de
   raphia sur l’herbe ; figure : comtoises/vache-blanc.jpg (900 × 773), vache au chocolat blanc seule.
+
+## souvenir-gourmand-franche-comte (23/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Aucun label (AOP, IGP)
+ni règle de transport aérien ou douanière affirmés (aucune source primaire consultée) : le lecteur est renvoyé à
+sa compagnie, à l’aéroport et au pays d’arrivée. Rien sur les prix, la santé ni les allergènes (renvoi à
+l’étiquette pour les régimes particuliers). Aucun retrait sur place évoqué (absent de faits-maison).
+Recherche (WebSearch, 23/12/2026) : « souvenir à rapporter de Franche-Comté » — les pages classées sont des
+listes de spécialités (guides touristiques, offices de tourisme, tops d’objets, boutiques régionales) ; aucune ne
+dit ce qui supporte le trajet du retour, ni comment le transporter en voiture ou en avion, ni quoi se faire livrer.
+Angle retenu : souvenirs classés par facilité de transport, voiture, avion, livraison après le séjour. Distinct
+de `cadeau-gourmand-franche-comte` (présentation des spécialités).
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Paiement par carte, nom et adresse du destinataire saisis au paiement, Colissimo avec suivi, France
+  métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-6-ferme.jpg (1200 × 1600, lu avec PIL), réglette fermée nouée de raphia
+  sur l’herbe ; figure : comtoises/vache-noir.jpg (900 × 746), vache au chocolat noir seule.
