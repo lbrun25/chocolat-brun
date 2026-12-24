@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-franc-comtois-expatrie',
+    titre: 'Cadeau pour un Franc-Comtois loin de chez lui : idées qui sentent le pays, colis à plusieurs et livraison',
+    titreSeo: 'Cadeau pour un Franc-Comtois loin de chez lui',
+    description:
+      'Quel cadeau offrir à un Franc-Comtois parti vivre ailleurs ? Ce qui lui manque, sept idées, le colis préparé à plusieurs et ce qui se fait livrer chez lui.',
+    extrait:
+      'Le comté de « son » fromager, une photo de sa rue, des recettes de famille, des vaches montbéliardes en chocolat : comment faire plaisir à un Franc-Comtois qui vit loin, qui envoie quoi dans la famille, quand l’offrir et que faire s’il vit à l’étranger.',
+    categorie: 'Terroir',
+    datePublication: '2026-12-24',
+    image: {
+      src: '/images/comtoises/coffret-20-ouvert-3.jpg',
+      alt: 'Boîte de 20 Belles Comtoises ouverte posée sur l’herbe : quatre colonnes de petites vaches en chocolat au lait, caramel, blanc et noir',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau Franc-Comtois loin de chez lui', 'cadeau Franc-Comtois expatrié', 'colis produits franc-comtois', 'cadeau mal du pays', 'cadeau Franche-Comté à distance'],
+    liens: ['souvenir-gourmand-franche-comte', 'cadeau-gourmand-franche-comte'],
+  },
+  {
     slug: 'souvenir-gourmand-franche-comte',
     titre: 'Souvenir à rapporter de Franche-Comté : quoi choisir, comment le transporter et quoi se faire livrer',
     titreSeo: 'Souvenir de Franche-Comté : quoi rapporter',

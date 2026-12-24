@@ -1,4 +1,5 @@
 import type { ContenuArticle } from './types'
+import CadeauFrancComtoisExpatrie, { faq as faqFrancComtois } from './cadeau-franc-comtois-expatrie'
 import SouvenirGourmandFrancheComte, { faq as faqSouvenir } from './souvenir-gourmand-franche-comte'
 import CadeauDepartRetraiteAgriculteur, { faq as faqRetraiteAgriculteur } from './cadeau-depart-retraite-agriculteur'
 import CadeauAnniversaireGourmandOriginal, { faq as faqAnniversaire } from './cadeau-anniversaire-gourmand-original'
@@ -78,6 +79,7 @@ export const contenus: Record<string, ContenuArticle> = {
   'chocolat-salon-de-the-accompagnement': { Corps: ChocolatSalonDeTheAccompagnement, faq: faqSalonDeThe },
   'mignardise-traiteur-buffet-chocolat': { Corps: MignardiseTraiteurBuffetChocolat, faq: faqTraiteurBuffet },
   'chocolat-fin-de-repas-restaurant-addition': { Corps: ChocolatFinDeRepasRestaurantAddition, faq: faqAddition },
+  'cadeau-franc-comtois-expatrie': { Corps: CadeauFrancComtoisExpatrie, faq: faqFrancComtois },
   'souvenir-gourmand-franche-comte': { Corps: SouvenirGourmandFrancheComte, faq: faqSouvenir },
   'cadeau-depart-retraite-agriculteur': { Corps: CadeauDepartRetraiteAgriculteur, faq: faqRetraiteAgriculteur },
   'cadeau-anniversaire-gourmand-original': { Corps: CadeauAnniversaireGourmandOriginal, faq: faqAnniversaire },

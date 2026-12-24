@@ -643,3 +643,23 @@ de `cadeau-gourmand-franche-comte` (présentation des spécialités).
   métropolitaine, colis préparés du mercredi au vendredi, 2 jours ouvrés d’acheminement → docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-6-ferme.jpg (1200 × 1600, lu avec PIL), réglette fermée nouée de raphia
   sur l’herbe ; figure : comtoises/vache-noir.jpg (900 × 746), vache au chocolat noir seule.
+
+## cadeau-franc-comtois-expatrie (24/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Aucun label (AOP, IGP),
+aucune règle douanière ou postale affirmée (aucune source primaire consultée) : pour un envoi hors de France, le
+lecteur est renvoyé aux règles du pays de destination. Rien sur les prix, la santé ni les allergènes (renvoi à
+l’étiquette). Aucune date limite de commande, rien sur Noël au-delà d’une mention générale.
+Recherche (WebSearch, 24/12/2026) : « cadeau pour un Franc-Comtois exilé loin de chez lui colis produits du pays »
+— les pages classées sont des box d’épicerie pour expatriés et des paniers garnis régionaux ; aucune ne dit ce qui
+manque à la personne, comment préparer le colis à plusieurs, quand l’offrir ni quoi faire si elle vit à
+l’étranger. Angle retenu : le destinataire (ce qui lui manque, idées précises, qui envoie quoi, moments, étranger).
+Distinct de `cadeau-gourmand-franche-comte` (spécialités) et `souvenir-gourmand-franche-comte` (transport).
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Paiement par carte, nom et adresse du destinataire saisis au paiement, Colissimo avec suivi, livraison en France
+  métropolitaine seulement, colis préparés du mercredi au vendredi, 2 jours ouvrés → docs/seo/faits-maison.md
+- Image de couverture : comtoises/coffret-20-ouvert-3.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte sur
+  l’herbe ; figure : comtoises/vache-lait.jpg (900 × 746), vache au chocolat au lait seule.
