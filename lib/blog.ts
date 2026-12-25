@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'lots-tombola-kermesse-gourmands',
+    titre: 'Lots de tombola et de kermesse gourmands : composer la pyramide des lots, les trouver et les présenter',
+    titreSeo: 'Lots de tombola gourmands : idées pour une association',
+    description:
+      'Quels lots gourmands pour une tombola, une kermesse ou un loto d’association ? Gros, moyens et petits lots, idées, collecte, conservation et présentation.',
+    extrait:
+      'Un gros lot qui fait vendre les tickets, des lots moyens, beaucoup de petits lots : comment bâtir la pyramide des lots d’une tombola ou d’une kermesse, cinq idées gourmandes, où trouver les dons, comment garder le chocolat jusqu’au tirage et mettre le stand en valeur.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-25',
+    image: {
+      src: '/images/comtoises/coffret-30-ouvert.jpg',
+      alt: 'Boîte de trente Belles Comtoises ouverte posée sur l’herbe : cinq colonnes de six petites vaches couchées en chocolat au lait, caramel, blanc et noir, couvercle blanc à grandes taches brunes posé derrière',
+      width: 1086,
+      height: 1448,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['idée lot tombola gourmand', 'lots kermesse association', 'lot loto association', 'gros lot tombola', 'panier garni tombola'],
+    liens: ['cadeau-gourmand-franche-comte', 'comment-conserver-le-chocolat'],
+  },
+  {
     slug: 'cadeau-franc-comtois-expatrie',
     titre: 'Cadeau pour un Franc-Comtois loin de chez lui : idées qui sentent le pays, colis à plusieurs et livraison',
     titreSeo: 'Cadeau pour un Franc-Comtois loin de chez lui',

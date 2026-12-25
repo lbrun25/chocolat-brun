@@ -663,3 +663,22 @@ Distinct de `cadeau-gourmand-franche-comte` (spécialités) et `souvenir-gourman
   métropolitaine seulement, colis préparés du mercredi au vendredi, 2 jours ouvrés → docs/seo/faits-maison.md
 - Image de couverture : comtoises/coffret-20-ouvert-3.jpg (1200 × 1600, lu avec PIL), boîte de 20 ouverte sur
   l’herbe ; figure : comtoises/vache-lait.jpg (900 × 746), vache au chocolat au lait seule.
+
+## lots-tombola-kermesse-gourmands (25/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques. Aucune règle sur les
+loteries affirmée : service-public.fr non résolu depuis l’environnement de l’agent (25/12/2026), le lecteur est
+seulement renvoyé à sa mairie pour les démarches. Rien sur les prix, la santé ni les allergènes. Aucun don de la
+maison ni partenariat associatif évoqué.
+Recherche (WebSearch, 25/12/2026) : « idée lot tombola gourmand association kermesse » — les pages classées
+(plateformes associatives, assureur, fiches d’organisation) traitent surtout la collecte et les démarches ; aucune
+ne propose de structure de lots (gros, moyens, petits), d’idées gourmandes concrètes ni la conservation du chocolat
+jusqu’au tirage. Angle retenu : la pyramide des lots, cinq idées gourmandes, collecte, conservation, présentation.
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Paiement par carte, Colissimo avec suivi, France métropolitaine, colis préparés du mercredi au vendredi
+  → docs/seo/faits-maison.md
+- Image (couverture et figure) : comtoises/coffret-30-ouvert.jpg (1086 × 1448, lu avec PIL), boîte de 30 ouverte
+  sur l’herbe, couvercle tacheté derrière.
