@@ -682,3 +682,22 @@ jusqu’au tirage. Angle retenu : la pyramide des lots, cinq idées gourmandes, 
   → docs/seo/faits-maison.md
 - Image (couverture et figure) : comtoises/coffret-30-ouvert.jpg (1086 × 1448, lu avec PIL), boîte de 30 ouverte
   sur l’herbe, couvercle tacheté derrière.
+
+## degustation-chocolat-a-la-maison (26/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques (organisation, ordre de
+dégustation, étapes, jeux). Aucune température chiffrée (renvoi à `comment-conserver-le-chocolat`), rien sur la
+santé ni les prix ; allergies : renvoi à l’étiquette. Aucune composition de coffret affirmée (la répartition des
+recettes par coffret n’est pas dans le code ni dans faits-maison) : l’article renvoie à la page des coffrets.
+Recherche (WebSearch, 26/12/2026) : « organiser une dégustation de chocolat chez soi entre amis » — résultats
+surtout anglophones (guides de « chocolate tasting party ») et, en français, des offres d’ateliers payants ;
+aucune page française ne donne à la fois le nombre de chocolats, l’ordre de passage, la fiche de questions et des
+jeux. Angle retenu : guide pratique complet, et la comparaison « même intérieur, chocolat différent ».
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; intérieur praliné
+  identique pour toutes (COMPOSITION) ; quatre recettes et leurs notes ; réglette de 6 (petit format), boîte de 12
+  (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) → `recettes`, `coffrets`,
+  `COMPOSITION` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Livraison chez le destinataire, France métropolitaine → docs/seo/faits-maison.md
+- Image : comtoises/coffret-20-detail.jpg (1200 × 1600, lu avec PIL), boîte ouverte sur l’herbe, trois colonnes
+  (lait ; blanc et caramel alternés ; noir), couvercle tacheté derrière.

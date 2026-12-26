@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'degustation-chocolat-a-la-maison',
+    titre: 'Organiser une dégustation de chocolat chez soi : combien en prévoir, dans quel ordre et quels jeux proposer',
+    titreSeo: 'Dégustation de chocolat chez soi : le guide pratique',
+    description:
+      'Comment organiser une dégustation de chocolat à la maison ? Nombre de chocolats, ordre de passage, étapes, fiche de notes et jeux pour une soirée entre amis.',
+    extrait:
+      'Quatre à six chocolats, servis du plus doux au plus intense, une fiche de notes et de l’eau plate : comment préparer une dégustation de chocolat chez soi, goûter chaque morceau en cinq temps, quelles questions se poser et quels jeux proposer, à l’aveugle ou en famille.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-26',
+    image: {
+      src: '/images/comtoises/coffret-20-detail.jpg',
+      alt: 'Boîte ouverte de Belles Comtoises posée sur l’herbe : trois colonnes de petites vaches couchées en chocolat, au lait à gauche, blanc et caramel en alternance au centre, noir à droite, couvercle tacheté derrière',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['organiser une dégustation de chocolat chez soi', 'dégustation de chocolat à la maison', 'soirée dégustation chocolat entre amis', 'comment déguster le chocolat', 'fiche de dégustation chocolat'],
+    liens: ['difference-chocolat-noir-lait-blanc', 'praline-gianduja-difference'],
+  },
+  {
     slug: 'lots-tombola-kermesse-gourmands',
     titre: 'Lots de tombola et de kermesse gourmands : composer la pyramide des lots, les trouver et les présenter',
     titreSeo: 'Lots de tombola gourmands : idées pour une association',
