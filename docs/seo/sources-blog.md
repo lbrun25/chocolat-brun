@@ -701,3 +701,24 @@ jeux. Angle retenu : guide pratique complet, et la comparaison « même intérie
 - Livraison chez le destinataire, France métropolitaine → docs/seo/faits-maison.md
 - Image : comtoises/coffret-20-detail.jpg (1200 × 1600, lu avec PIL), boîte ouverte sur l’herbe, trois colonnes
   (lait ; blanc et caramel alternés ; noir), couvercle tacheté derrière.
+
+## chocolat-nouvel-an-voeux (27/12/2026)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques (cadeaux de janvier,
+retrouvailles, carte de vœux, rattrapage d’un cadeau de Noël manqué). L’usage de présenter ses vœux jusqu’à la fin
+janvier est donné comme une convention courante (« on admet généralement »), sans date ni origine historique.
+Épiphanie citée sans aucune histoire de la galette. Rien sur les prix, la santé ni les allergènes ; pas d’étrennes
+(sujet N8 bloqué). Le conseil sur le colis froid reprend l’article `envoyer-des-chocolats-par-la-poste`, sans
+température chiffrée.
+Recherche (WebSearch, 27/12/2026) : « cadeau de vœux début d’année gourmand janvier idée » — les pages classées
+sont des listes de cadeaux de Noël recyclées (magazines, épiceries fines) et un article de cadeaux « pour bien
+débuter l’année » hors gourmand ; aucune ne traite à qui offrir en janvier, la carte de vœux ni le rattrapage d’un
+cadeau de Noël manqué. Angle retenu : le cadeau de vœux comme geste léger et partagé, par destinataire.
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format), boîte de 30 (très grand format) ; quatre
+  recettes et leurs notes → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Adresse et nom du destinataire saisis au paiement, Colissimo avec suivi, France métropolitaine, colis préparés
+  du mercredi au vendredi → docs/seo/faits-maison.md
+- Image (couverture et figure) : comtoises/coffret-carre-ferme.jpg (1200 × 1600, lu avec PIL), boîte fermée sur
+  l’herbe, couvercle tacheté, lien de raphia, étiquette à tête de vache.

@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'chocolat-nouvel-an-voeux',
+    titre: 'Cadeau de vœux en janvier : quoi offrir pour la nouvelle année, à qui, et comment rattraper un Noël manqué',
+    titreSeo: 'Cadeau de vœux en janvier : idées gourmandes à offrir',
+    description:
+      'Quel cadeau offrir avec ses vœux en janvier ? Idées gourmandes à partager, à qui les offrir, quoi écrire sur la carte et comment rattraper un Noël manqué.',
+    extrait:
+      'Un cadeau léger, qui se partage et accompagne un « bonne année » : à qui offrir un cadeau de vœux en janvier (retrouvailles, visite aux aînés, reprise au bureau), quelles idées gourmandes choisir, que mettre sur la carte et comment transformer un cadeau de Noël manqué en cadeau de nouvel an.',
+    categorie: 'Conseils',
+    datePublication: '2026-12-27',
+    image: {
+      src: '/images/comtoises/coffret-carre-ferme.jpg',
+      alt: 'Boîte de Belles Comtoises fermée, posée sur l’herbe : couvercle blanc à grandes taches brunes de robe montbéliarde, noué d’un lien de raphia, étiquette brune à tête de vache',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 6,
+    motsCles: ['cadeau de vœux', 'cadeau nouvel an gourmand', 'cadeau début d’année', 'cadeau bonne année', 'rattraper un cadeau de Noël oublié'],
+    liens: ['cadeau-noel-derniere-minute-chocolat', 'cadeau-remerciement-gourmand'],
+  },
+  {
     slug: 'degustation-chocolat-a-la-maison',
     titre: 'Organiser une dégustation de chocolat chez soi : combien en prévoir, dans quel ordre et quels jeux proposer',
     titreSeo: 'Dégustation de chocolat chez soi : le guide pratique',
