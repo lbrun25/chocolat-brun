@@ -33,7 +33,7 @@ lignes dont la saison est fermée sont sautées. Ordre = priorité.
 | M19 | `cadeau-mariage-invites-chocolat-restauration` | chocolats pour réception mariage traiteur | Professionnels | mars–sept. | Pour traiteurs et salles de réception : le chocolat au café du mariage. | à écrire |
 | M20 | `degustation-chocolat-a-la-maison` | organiser une dégustation de chocolat chez soi | Conseils | — | Atelier ludique avec les quatre recettes : ordre, questions à se poser. Aucune allégation santé. | publié le 26/12/2026 (`degustation-chocolat-a-la-maison`) |
 | M21 | `cadeau-saint-nicolas-enfants-chocolat` | cadeau Saint-Nicolas enfant chocolat | Terroir | nov.–6 déc. | Idées pratiques pour le 6 décembre, sans refaire l’histoire traitée dans `chocolats-de-noel-traditions`. | à écrire |
-| M22 | `chocolat-nouvel-an-voeux` | cadeau de vœux début d’année gourmand | Conseils | 26 déc.–janv. | Cadeaux de janvier : vœux, retrouvailles, rattraper un Noël manqué. | à écrire |
+| M22 | `chocolat-nouvel-an-voeux` | cadeau de vœux début d’année gourmand | Conseils | 26 déc.–janv. | Cadeaux de janvier : vœux, retrouvailles, rattraper un Noël manqué. | publié le 27/12/2026 (`chocolat-nouvel-an-voeux`) |
 | M23 | `cadeau-fete-des-grands-meres-chocolat` | cadeau fête des grands-mères chocolat | Conseils | janv.–mars | Idées pour la fête des grands-mères, coffret livré chez elle. | à écrire |
 | M24 | `cadeau-fete-des-meres-gourmand` | cadeau fête des mères gourmand | Conseils | avr.–mai | Top d’idées gourmandes, livraison directe. | à écrire |
 | M25 | `cadeau-fete-des-peres-gourmand` | cadeau fête des pères gourmand | Conseils | mai–juin | Top d’idées gourmandes pour un père. | à écrire |
