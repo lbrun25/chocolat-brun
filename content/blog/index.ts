@@ -1,4 +1,5 @@
 import type { ContenuArticle } from './types'
+import CadeauFeteDesGrandsMeresChocolat, { faq as faqGrandsMeres } from './cadeau-fete-des-grands-meres-chocolat'
 import ChocolatNouvelAnVoeux, { faq as faqVoeux } from './chocolat-nouvel-an-voeux'
 import DegustationChocolatALaMaison, { faq as faqDegustation } from './degustation-chocolat-a-la-maison'
 import LotsTombolaKermesseGourmands, { faq as faqTombola } from './lots-tombola-kermesse-gourmands'
@@ -82,6 +83,7 @@ export const contenus: Record<string, ContenuArticle> = {
   'chocolat-salon-de-the-accompagnement': { Corps: ChocolatSalonDeTheAccompagnement, faq: faqSalonDeThe },
   'mignardise-traiteur-buffet-chocolat': { Corps: MignardiseTraiteurBuffetChocolat, faq: faqTraiteurBuffet },
   'chocolat-fin-de-repas-restaurant-addition': { Corps: ChocolatFinDeRepasRestaurantAddition, faq: faqAddition },
+  'cadeau-fete-des-grands-meres-chocolat': { Corps: CadeauFeteDesGrandsMeresChocolat, faq: faqGrandsMeres },
   'chocolat-nouvel-an-voeux': { Corps: ChocolatNouvelAnVoeux, faq: faqVoeux },
   'degustation-chocolat-a-la-maison': { Corps: DegustationChocolatALaMaison, faq: faqDegustation },
   'lots-tombola-kermesse-gourmands': { Corps: LotsTombolaKermesseGourmands, faq: faqTombola },

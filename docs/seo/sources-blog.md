@@ -722,3 +722,25 @@ cadeau de Noël manqué. Angle retenu : le cadeau de vœux comme geste léger et
   du mercredi au vendredi → docs/seo/faits-maison.md
 - Image (couverture et figure) : comtoises/coffret-carre-ferme.jpg (1200 × 1600, lu avec PIL), boîte fermée sur
   l’herbe, couvercle tacheté, lien de raphia, étiquette à tête de vache.
+
+## cadeau-fete-des-grands-meres-chocolat (02/01/2027)
+
+Aucun fait historique, réglementaire ou technique externe : article de conseils pratiques (idées de cadeaux, selon
+l’âge des petits-enfants, choix d’une gourmandise, cadeaux à éviter). La date de la fête (règle du premier dimanche
+de mars) et son origine commerciale n’ont PAS pu être vérifiées sur une source primaire : la fête n’a pas de texte
+officiel et laposte.fr n’est pas résolu depuis l’environnement de l’agent (02/01/2027) ; l’article ne donne donc
+ni date ni origine, ni marque. Rien sur les prix, la santé ni les allergènes. Aucune date limite de commande.
+Recherche (WebSearch, 02/01/2027) : « cadeau fête des grands-mères chocolat idée » et « fête des grands-mères 2027
+date » — les pages classées sont des catalogues de boutiques (ballotins, box) et des listes de magazines sans fil
+conducteur ; aucune ne classe les idées selon l’âge des petits-enfants ni n’aide à choisir la gourmandise selon le
+mode de vie de la grand-mère. Angle retenu : idées par âge des petits-enfants, trois questions pour choisir la
+gourmandise, cadeaux à éviter. Distinct de `cadeau-noel-grands-parents-a-distance` (Noël, envoi à distance), vers
+lequel l’article renvoie pour l’envoi.
+- Belles Comtoises : vaches montbéliardes en chocolat pur beurre de cacao praliné noisette ; réglette de 6 (petit
+  format), boîte de 12 (format découverte), boîte de 20 (grand format) ; quatre recettes et leurs notes
+  → `recettes` et `coffrets` de lib/belles-comtoises.ts, docs/seo/faits-maison.md
+- Moulage, enrobage et emballage à Charquemont (Doubs) ; Mélanie et Cédric Brun → docs/seo/faits-maison.md
+- Nom et adresse du destinataire saisis au paiement, Colissimo avec suivi, France métropolitaine, colis préparés
+  du mercredi au vendredi → docs/seo/faits-maison.md
+- Image (couverture et figure) : comtoises/coffret-6-ouvert.jpg (1200 × 1600, lu avec PIL), réglette ouverte sur
+  l’herbe, six vaches couchées (noir, lait, blanc, caramel), couvercle tacheté en travers.

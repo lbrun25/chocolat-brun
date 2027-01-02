@@ -67,6 +67,26 @@ export const SITE_NAME = 'Cédric Brun – Maître Artisan Pâtissier Chocolatie
 
 const ARTICLES: ArticleMeta[] = [
   {
+    slug: 'cadeau-fete-des-grands-meres-chocolat',
+    titre: 'Cadeau fête des grands-mères : idées selon l’âge des petits-enfants, gourmandises et erreurs à éviter',
+    titreSeo: 'Cadeau fête des grands-mères : idées gourmandes',
+    description:
+      'Quel cadeau offrir à sa grand-mère pour sa fête ? Idées selon l’âge des petits-enfants, gourmandise à son goût, livraison chez elle et cadeaux à éviter.',
+    extrait:
+      'Un moment avec elle, une attention des petits-enfants et un petit plaisir à son goût : les idées de cadeau pour la fête des grands-mères, de l’empreinte de main au coffret livré chez elle, comment choisir une gourmandise qui lui ressemble et les cadeaux qui tombent à plat.',
+    categorie: 'Conseils',
+    datePublication: '2027-01-02',
+    image: {
+      src: '/images/comtoises/coffret-6-ouvert.jpg',
+      alt: 'Réglette de six Belles Comtoises ouverte sur l’herbe : six petites vaches couchées en chocolat noir, au lait, blanc et caramel dans l’étui blanc, couvercle à taches brunes posé en travers',
+      width: 1200,
+      height: 1600,
+    },
+    tempsLectureMin: 5,
+    motsCles: ['cadeau fête des grands-mères', 'cadeau fête des grands-mères chocolat', 'idée cadeau mamie', 'cadeau grand-mère gourmand', 'cadeau petit-enfant pour sa grand-mère'],
+    liens: ['cadeau-noel-grands-parents-a-distance', 'degustation-chocolat-a-la-maison'],
+  },
+  {
     slug: 'chocolat-nouvel-an-voeux',
     titre: 'Cadeau de vœux en janvier : quoi offrir pour la nouvelle année, à qui, et comment rattraper un Noël manqué',
     titreSeo: 'Cadeau de vœux en janvier : idées gourmandes à offrir',
